@@ -182,11 +182,14 @@
 <tr><td>💼 내 자산</td><td>내가 넣은 보유 종목의 손익, 종목별 <b>보유 성적표</b>, VOO·QQQM·SMH와 비교 그래프</td><td>넣기·고치기·지우기는 <a href="#assets">6. 내 자산 관리</a></td></tr>
 <tr><td>🧪 모델 포트폴리오</td><td>ZekiRex™ 규칙만으로 굴리는 가상 $100,000 계좌의 날마다 기록·보유 종목</td><td>규칙이 실제로 통하는지 보는 성적표</td></tr>
 <tr><td>🌤️ 시장 날씨</td><td>지수·금리·환율·원자재 한눈에, 상승장/조정/하락장 판정</td><td>「시장 하락기」면 새로 사지 않음</td></tr>
-<tr><td>🔥 돈의 흐름</td><td>업종 칸 지도(크기 = 시가총액, 색 = 등락), 1일~1년 기간 바꾸기, 3개월·1년 모두 강한 <b>주도 업종</b></td><td>매수 후보는 주도 업종에서 많이 나옴. 이름이 안 보이는 작은 칸은 누르면 이름이 뜸</td></tr>
-<tr><td>📰 뉴스</td><td>미국·한국 주요 뉴스(한국어판은 번역), 주제별 막대</td><td>보유·관심 종목 뉴스는 꼬리표로 표시</td></tr>
+<tr><td>🔥 돈의 흐름</td><td>오늘 가장 강한·약한 업종, <b>업종 순위</b>(순위 = 업종 안 종목들이 3~12개월 동안 얼마나 올랐나, 최근 3개월을 두 배로 · 3주 = 순위 변화 · 3개월 = 등락 · 체력 = 업종 안 종목 중 50일선 위 비율 · 5종목 이상 업종만), 🔥 <b>주도 업종</b>(순위 위쪽 + 업종 안 대부분 종목이 오름), 업종 칸 지도(1일~1년)</td><td><b>업종 이름을 누르면 그 안 종목 목록</b>(3개월 등락, 칸 이름을 누르면 다시 정렬). 매수 후보는 주도 업종에서 많이 나옴</td></tr>
+<tr><td>📰 뉴스</td><td><b>뉴스 열지도</b>(상자 크기 = 이 주제를 다룬 매체 수 · 색 = 지난 판보다 더 다루나(주황)·덜 다루나(파랑)), 지금 꼭 볼 5가지, 미국·한국 주요 뉴스(한국어판은 번역)</td><td>상자를 누르면 그 주제 기사 목록으로. 보유·관심 종목 뉴스는 꼬리표로 표시</td></tr>
 <tr><td>⭐ 종목</td><td>규칙 통과(매수·매수 대기) · 패턴 · 보유 · 관심 네 탭</td><td>매일 장 마감 뒤 새 목록</td></tr>
 <tr><td>📈 차트</td><td>마지막에 본 종목 차트로 바로 이동</td><td>위쪽 찾기 칸에 이름·코드(한글·영어 모두)</td></tr>
 </table>
+<!--zrfig:menu2-->
+<div class="figs"><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_sector_ko.jpg" alt="🔥 돈의 흐름 — 업종 순위 (순위 · 3주 순위 변화 · 3개월 등락 · 체력, 🔥 주도 업종)" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>🔥 돈의 흐름 — 업종 순위 (순위 · 3주 순위 변화 · 3개월 등락 · 체력, 🔥 주도 업종)</figcaption></figure><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_sectorlist_ko.jpg" alt="업종 이름을 누르면 그 안 종목 목록 — 칸 이름을 누르면 다시 정렬" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>업종 이름을 누르면 그 안 종목 목록 — 칸 이름을 누르면 다시 정렬</figcaption></figure><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_newsheat_ko.jpg" alt="📰 뉴스 열지도 — 상자 크기 = 다룬 매체 수 · 색 = 지난 판보다 더(주황)/덜(파랑) 다룸" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>📰 뉴스 열지도 — 상자 크기 = 다룬 매체 수 · 색 = 지난 판보다 더(주황)/덜(파랑) 다룸</figcaption></figure></div>
+<!--/zrfig:menu2-->
 <figure><img src="/assets/guide_list_ko.jpg" alt="종목 목록 카드" loading="lazy"><figcaption>⭐ 종목 → 규칙 통과. 1줄: 이름·최근 흐름·☆관심·＋기록 / 2줄: RS·가격·오늘 등락 / 3줄: 상태와 매수점까지 거리.</figcaption></figure>
 
 </div></details><details class="zf"><summary>6. 내 자산 관리 — 넣기 · 고치기 · 지우기</summary><div class="zfb"><!--zrg:assets-->
@@ -345,6 +348,8 @@
 <p>앱은 시험판 기간 동안 거의 매일 바뀝니다. 바뀐 것을 여기에 날짜순으로 적습니다.</p>
 <table>
 <tr><th style="width:18%">날짜</th><th>바뀐 것</th></tr>
+<tr><td>2026-11-27</td><td>🔥 돈의 흐름에 업종 순위 표가 생겼습니다 — 순위·3주 순위 변화·3개월 등락·체력(50일선 위 종목 비율), 🔥 주도 업종 표시. 업종 이름을 누르면 그 안 종목 목록이 열립니다.</td></tr>
+<tr><td></td><td>📰 뉴스 맨 위에 뉴스 열지도(주제별 상자 · 크기 = 매체 수 · 색 = 지난 판보다 더/덜 다룸)와 「지금 꼭 볼 5가지」가 생겼습니다.</td></tr>
 <tr><td>2026-11-21</td><td>오늘 화면의 「밤사이 미국 → 오늘 한국」 대신 「이번 하락의 모양」: 무엇이 버티고 무엇이 빠지는지, 가장 닮은 과거 하락장과 그 바닥 뒤 1년을 보여 줍니다 (예측 아님).</td></tr>
 <tr><td>2026-11-20</td><td>차트의 RS · 거래량 표시를 짧은 말로: 「▼ 시장보다 약함 · 21일·50일 평균 아래」 · 「오늘 거래량 7.1M · 평소 7.3M · 97% (보통)」.</td></tr>
 <tr><td></td><td>차트 왼쪽 위에 그 종목·지수의 기간 수익률(올해 · 1년)이 보입니다.</td></tr>
