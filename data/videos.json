@@ -277,6 +277,29 @@
    "hidden": true
   },
   {
+   "id": "ZyOebNo6YLo",
+   "series": "news",
+   "part": null,
+   "public_at": null,
+   "secs": 230,
+   "title_ko": "주식은 지식이 아니라 마음이었다 — 제키렉스(ZekiRex™)를 만든 이유",
+   "title_en": "주식은 지식이 아니라 마음이었다 — 제키렉스(ZekiRex™)를 만든 이유",
+   "sum_ko": [
+    "실리콘밸리에서 커리어 대부분을 보낸 창업자가 ZekiRex™를 만든 이유를 직접 이야기합니다. 성배를 찾아 지식을 쌓았지만, 시장에서 버티게 해 준 건 마음이었고, 그 마음을 지키는 건 규칙이었습니다."
+   ],
+   "sum_en": [
+    "The founder, who spent most of his career in Silicon Valley, explains why he built ZekiRex™: the search for a holy grail of knowledge led to the mind — and rules are what protect it."
+   ],
+   "chapters": [],
+   "sources_ko": "",
+   "sources_en": "",
+   "hold_ko": "",
+   "hold_en": "",
+   "date": "2026-11-29",
+   "auto": true,
+   "hidden": false
+  },
+  {
    "id": "jFB7cP18M14",
    "series": "news",
    "part": null,
@@ -2772,7 +2795,7 @@
   "metric": "views",
   "rows": {
    "m9Td3lPKew0": [
-    3414,
+    3420,
     33
    ],
    "Y_9WxQ9wZJw": [
@@ -2784,7 +2807,7 @@
     2
    ],
    "2mdAsfe-97I": [
-    1216,
+    1217,
     1
    ],
    "8k5ls3_7Gdw": [
@@ -2792,7 +2815,7 @@
     4
    ],
    "kpiHtqkQa5A": [
-    1043,
+    1045,
     2
    ],
    "D9LLbs9I-7g": [
@@ -2820,7 +2843,7 @@
     0
    ],
    "j8lE4A4u-80": [
-    510,
+    517,
     0
    ],
    "S40is_VpVhA": [
@@ -2828,7 +2851,7 @@
     0
    ],
    "l40s0a2hre4": [
-    363,
+    364,
     7
    ],
    "p5r2vZ9WGd0": [
@@ -2860,27 +2883,27 @@
     0
    ],
    "bgZ--tRqni0": [
-    211,
+    212,
     3
    ],
    "FDAhE002yVw": [
     188,
     0
    ],
+   "d31ikYzMljA": [
+    176,
+    1
+   ],
    "hzDu3Z3jUQA": [
     176,
     1
    ],
-   "d31ikYzMljA": [
-    174,
-    1
+   "iRU39-IV4ik": [
+    167,
+    0
    ],
    "ATyChLGRQTU": [
     152,
-    0
-   ],
-   "iRU39-IV4ik": [
-    150,
     0
    ],
    "wvts3ybj2nY": [
@@ -2899,17 +2922,17 @@
     84,
     0
    ],
+   "IlffKUqt_vE": [
+    70,
+    -1
+   ],
    "30ggRVhQROc": [
-    65,
+    68,
     0
    ],
    "MFsKiKeyINE": [
     65,
     0
-   ],
-   "IlffKUqt_vE": [
-    64,
-    -1
    ],
    "rOsgdEIpkw8": [
     60,
@@ -2927,12 +2950,16 @@
     51,
     1
    ],
+   "VgKZ64ql5HQ": [
+    49,
+    0
+   ],
    "TSExHEMNysU": [
     42,
     1
    ],
    "jFB7cP18M14": [
-    39,
+    41,
     0
    ],
    "ZPmVJATK6kU": [
@@ -2943,12 +2970,12 @@
     16,
     0
    ],
-   "YyEblSA_vtg": [
+   "5lRG8IZnNBg": [
     15,
     0
    ],
-   "5lRG8IZnNBg": [
-    14,
+   "YyEblSA_vtg": [
+    15,
     0
    ],
    "u02qE30XOeE": [
@@ -3041,6 +3068,7 @@
   "pkTYjcb2snw": "private",
   "MK5Ugro9qI0": "public",
   "iRU39-IV4ik": "public",
+  "ZyOebNo6YLo": "public",
   "jFB7cP18M14": "public",
   "bgZ--tRqni0": "public",
   "l40s0a2hre4": "public",
@@ -3087,9 +3115,10 @@
  },
  "views": {
   "pkTYjcb2snw": 0,
-  "MK5Ugro9qI0": 143,
+  "MK5Ugro9qI0": 148,
   "iRU39-IV4ik": 175,
-  "jFB7cP18M14": 44,
+  "ZyOebNo6YLo": 0,
+  "jFB7cP18M14": 45,
   "bgZ--tRqni0": 212,
   "l40s0a2hre4": 362,
   "m9Td3lPKew0": 3423,
