@@ -2790,7 +2790,7 @@
  ],
  "_curation": "2026-11-17 Rex: 사이트를 대표하는 영상만 싣는다. hidden=true 는 유튜브에만 둔다(주간 채점·종목 해부 등 중단·시기성 영상). 새 영상은 build·memory 시리즈만 자동 공개, 나머지는 hidden 으로 들어와 선별 후 공개.",
  "popularity": {
-  "asof": "2026-11-29",
+  "asof": "2026-11-30",
   "window_days": 28,
   "metric": "views",
   "rows": {
@@ -2902,10 +2902,6 @@
     174,
     0
    ],
-   "M7Z_ntzRwo4": [
-    153,
-    0
-   ],
    "ATyChLGRQTU": [
     152,
     0
@@ -2926,10 +2922,6 @@
     84,
     0
    ],
-   "SoKNh9_6t1U": [
-    71,
-    0
-   ],
    "30ggRVhQROc": [
     70,
     0
@@ -2946,20 +2938,24 @@
     60,
     0
    ],
-   "rOsgdEIpkw8": [
-    59,
+   "M7Z_ntzRwo4": [
+    58,
     0
    ],
    "VgKZ64ql5HQ": [
     55,
     0
    ],
-   "IN7Cw2sJ06A": [
-    48,
-    1
+   "rOsgdEIpkw8": [
+    54,
+    0
    ],
    "loE-QBT9kCI": [
     45,
+    1
+   ],
+   "IN7Cw2sJ06A": [
+    43,
     1
    ],
    "jFB7cP18M14": [
@@ -2967,35 +2963,39 @@
     0
    ],
    "TSExHEMNysU": [
-    39,
-    1
+    35,
+    0
    ],
-   "TkiPnvVFK8o": [
-    28,
+   "SoKNh9_6t1U": [
+    18,
     0
    ],
    "5lRG8IZnNBg": [
-    17,
+    16,
     0
    ],
    "l276xYYJQkI": [
     16,
     0
    ],
-   "ZPmVJATK6kU": [
-    14,
+   "TkiPnvVFK8o": [
+    12,
     0
    ],
    "YyEblSA_vtg": [
-    13,
+    12,
     0
    ],
    "u02qE30XOeE": [
-    13,
+    12,
+    0
+   ],
+   "ZPmVJATK6kU": [
+    10,
     0
    ],
    "YG6EG8mEdgg": [
-    11,
+    9,
     0
    ],
    "y9mFLVDLdes": [
@@ -3006,15 +3006,15 @@
     7,
     0
    ],
-   "hH-wMTViLQo": [
-    6,
-    0
-   ],
    "wdxSLG-qqPk": [
     6,
     0
    ],
    "2ai_e19ChXU": [
+    5,
+    0
+   ],
+   "hH-wMTViLQo": [
     5,
     0
    ],
@@ -3027,10 +3027,6 @@
     0
    ],
    "DazMISBOLH4": [
-    4,
-    0
-   ],
-   "pdQXntfyrlE": [
     4,
     0
    ],
@@ -3047,6 +3043,10 @@
     0
    ],
    "i7sPerfsY5U": [
+    3,
+    0
+   ],
+   "pdQXntfyrlE": [
     3,
     0
    ],
@@ -3124,8 +3124,8 @@
  "views": {
   "pkTYjcb2snw": 0,
   "MK5Ugro9qI0": 162,
-  "iRU39-IV4ik": 176,
-  "ZyOebNo6YLo": 71,
+  "iRU39-IV4ik": 177,
+  "ZyOebNo6YLo": 86,
   "jFB7cP18M14": 46,
   "bgZ--tRqni0": 218,
   "l40s0a2hre4": 366,
