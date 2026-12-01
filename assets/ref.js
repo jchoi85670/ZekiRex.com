@@ -80,3 +80,17 @@
     },true);
   }catch(e){}
 })();
+// 2026-12-01 Rex 「잉글리시인지 코리안인지 알고 해야」: 앱으로 가는 모든 링크에 이 페이지 언어를 붙인다 (/en/ = en, 나머지 = ko).
+// 앱은 ?lang= 을 받아 zr_lang 에 저장 → 법적 고지·가입 전 안내·화면이 처음부터 같은 언어.
+(function(){
+  try{
+    var L=/^\/en(\/|$)/.test(location.pathname)?'en':'ko';
+    function tag(a){
+      var h=a.getAttribute('href')||''; if(!/^https:\/\/app\.zekirex\.com/i.test(h)) return;
+      try{ var u=new URL(h); if(u.searchParams.get('lang')===L) return; u.searchParams.set('lang',L); a.setAttribute('href',u.toString()); }catch(e){}
+    }
+    function all(){ var x=document.querySelectorAll('a[href^="https://app.zekirex.com"]'); for(var i=0;i<x.length;i++) tag(x[i]); }
+    if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',all); else all();
+    document.addEventListener('click',function(ev){ var a=ev.target&&ev.target.closest?ev.target.closest('a'):null; if(a) tag(a); },true);
+  }catch(e){}
+})();
