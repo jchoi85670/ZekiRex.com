@@ -15,7 +15,7 @@
  "kr": {
   "asof": "2026-12-02",
   "compass": "red",
-  "ai_m": 80.8,
+  "ai_m": 78.7,
   "ai_q": 77.3,
   "ai": "red",
   "signals_on": 0,
@@ -27,7 +27,7 @@
   "dd": -51.7,
   "exp_month": "2026-10",
   "px_week": "2026-12-04",
-  "ai_month": "2026-09",
+  "ai_month": "2026-10",
   "compass_since": "2026-10-07"
  },
  "us_rate2y": {
@@ -39,5 +39,5 @@
  },
  "us_stance": "red",
  "kr_stance": "red",
- "built": "2026-12-03T05:53"
+ "built": "2026-12-03T07:53"
 }
