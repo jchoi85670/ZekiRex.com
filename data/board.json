@@ -2,10 +2,10 @@
  "us": {
   "asof": "2026-12-03",
   "compass": "red",
-  "ai_m": 74.4,
+  "ai_m": 71.6,
   "ai_q": 77.3,
   "ai": "red",
-  "ai_month": "2026-09",
+  "ai_month": "2026-10",
   "gauge_n": 0,
   "gauge": "green",
   "compass_since": "2026-10-30",
@@ -39,5 +39,5 @@
  },
  "us_stance": "red",
  "kr_stance": "red",
- "built": "2026-12-04T07:48"
+ "built": "2026-12-04T09:22"
 }
