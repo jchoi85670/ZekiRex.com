@@ -1,0 +1,96 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZekiRex™ 앱 시작하기</title>
+<meta name="description" content="ZekiRex™ 앱 쉬운 안내: 로그인, 휴대폰 홈 화면에 추가, 처음 볼 다섯 가지.">
+<link rel="icon" href="/assets/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="canonical" href="https://zekirex.com/start.html"><link rel="alternate" hreflang="en" href="https://zekirex.com/en/start.html">
+<style>
+:root{--navy:#0B1F3A;--ink:#1B2433;--mut:#5B6678;--line:#DCE4F2;--soft:#F3F6FB;--blue:#0A84FF;--amber:#FFF7DB}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 'IBM Plex Sans KR','IBM Plex Sans',-apple-system,system-ui,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+.hero{background:var(--navy);color:#fff;padding:34px 0 30px}
+.hero img{width:64px;height:64px;border-radius:14px;vertical-align:middle;margin-right:12px}
+.hero h1{display:inline;font-size:clamp(28px,6vw,40px);line-height:1.15;vertical-align:middle}
+.hero p{font-size:18px;color:#C9D6EA;margin:16px 0 0}
+.go{display:inline-block;margin-top:18px;background:#fff;color:var(--navy);font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none}
+h2{font-size:25px;line-height:1.25;margin:36px 0 10px;color:var(--navy)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:10px 0 10px 46px;border-bottom:1px solid var(--line)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:10px;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;text-align:center;line-height:32px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.tabs button{font:600 16px 'IBM Plex Sans',sans-serif;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{background:var(--soft);border-radius:14px;padding:14px 16px}
+.panel img{width:100%;max-width:360px;border-radius:12px;border:1px solid var(--line);display:block;margin:12px auto 4px;background:#fff}
+.tip{background:var(--amber);border-radius:12px;padding:12px 16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{display:block;font-size:18px;margin-bottom:4px}
+.faq p{margin:0 0 14px}
+.fine{color:var(--mut);font-size:14px;border-top:1px solid var(--line);margin-top:36px;padding:18px 0 40px}
+kbd{font:inherit;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:6px;padding:0 6px}
+</style></head><body>
+<section class="hero"><div class="w">
+<img src="/assets/zekirex-app-icon-180.png" alt=""><h1>ZekiRex™ 앱 시작하기</h1>
+<p>종목 차트, 시장 날씨, 꼭 볼 뉴스를 한곳에서. 휴대폰에 설치하는 데 2분이면 됩니다.</p>
+<a class="go" href="https://app.zekirex.com/join?lang=ko&ref=start">앱 열기 →</a>
+</div></section>
+
+<div class="w">
+<h2>1. 로그인</h2>
+<ol class="steps">
+<li>휴대폰에서 <b>app.zekirex.com</b> 을 엽니다. 아이폰은 꼭 <b>Safari</b> 로.</li>
+<li>이메일을 넣습니다. <b>Gmail</b> 이면 <kbd>Google</kbd> 한 번이면 끝. 다른 이메일은 6자리 코드가 옵니다. 안 오면 스팸함을 확인하세요.</li>
+<li>한 번 로그인하면 30일 동안 유지됩니다.</li>
+</ol>
+
+<h2>2. 홈 화면에 추가</h2>
+<p style="margin:0">꼭 <b>로그인한 다음</b> 하세요. 내 폰을 고르세요:</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="t-ios" aria-selected="true">아이폰</button>
+<button role="tab" id="t-and" aria-selected="false">안드로이드</button>
+</div>
+<div class="panel" id="p-ios">
+<ol class="steps">
+<li>Safari 오른쪽 아래 <kbd>⋯</kbd> 를 누릅니다.</li>
+<li><kbd>공유 ⬆︎</kbd> 를 누릅니다. (아래에 공유 ⬆︎ 버튼이 바로 보이면 그걸 누르세요.)</li>
+<li>아래로 내려서 <b>「홈 화면에 추가」</b> 를 누릅니다.</li>
+<li>오른쪽 위 <b>「추가」</b>. 이제 새 아이콘으로 ZekiRex™ 를 엽니다.</li>
+</ol>
+<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600;color:var(--blue)">그림으로 보기</summary><img src="/assets/guide_iphone_m.jpg" alt="아이폰: ⋯ → 공유 → 홈 화면에 추가 → 추가" loading="lazy"></details>
+<p style="font-size:15px;color:var(--mut);margin:6px 0 0">아이폰에서 크롬을 쓰면: 주소창 옆 공유 ⬆︎ → 「홈 화면에 추가」.</p>
+</div>
+<div class="panel" id="p-and" hidden>
+<ol class="steps">
+<li><b>크롬</b>으로 앱을 엽니다. 아래에 <kbd>앱 설치</kbd> 버튼이 보이면 누르세요. 끝.</li>
+<li>버튼이 없으면 오른쪽 위 <kbd>⋮</kbd>.</li>
+<li>메뉴를 아래로 내려 <b>「앱 설치」</b> (또는 <b>「홈 화면에 추가」</b>).</li>
+<li><b>「설치」</b>. 새 아이콘으로 ZekiRex™ 를 엽니다.</li>
+</ol>
+<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600;color:var(--blue)">그림으로 보기</summary><img src="/assets/guide_android_m.jpg" alt="안드로이드: ⋮ → 앱 설치 → 설치" loading="lazy"></details>
+<p style="font-size:15px;color:var(--mut);margin:6px 0 0">삼성 인터넷: 메뉴 ≡ → 「현재 페이지 추가」 → 홈 화면.</p>
+</div>
+<div class="tip">💡 <b>아이콘을 누르면 흰 화면?</b> 아이콘을 지우고, Safari(또는 크롬)에서 로그인한 다음 다시 추가하세요.</div>
+
+<h2>3. 처음 볼 다섯 가지</h2>
+<div class="grid">
+<div class="card"><b>🏠 오늘</b>한 화면 요약: 지수, 오늘의 신호, 이번 주 중요한 날짜.</div>
+<div class="card"><b>🌤️ 시장 날씨</b>지금 시장이 튼튼한지 약한지. 지금 단계를 알려 줍니다: 기다림 · 조금만 · 절반 · 완전 투자.</div>
+<div class="card"><b>⭐ 종목</b>정해진 규칙이 고른 목록. 종목마다 가격과 매수점까지 거리.</div>
+<div class="card"><b>📈 차트</b>아무 종목이나 누르세요. 패턴과 매수·매도 지점이 차트에 그려져 있습니다.</div>
+<div class="card"><b>⛶ 차트만</b>「⛶ 차트만」을 누르면 차트가 화면 가득. 🔍 로 다른 종목으로 바로.</div>
+<div class="card"><b>💬 의견 보내기</b>화면 아래 파란 버튼. 헷갈리는 점을 알려 주시면 보통 그날 고칩니다.</div>
+</div>
+
+<h2>자주 묻는 질문</h2>
+<div class="faq">
+<p><b>무료인가요?</b><br>네, 시험판 기간에는 무료입니다.</p>
+<p><b>내 보유 종목을 다른 사람이 볼 수 있나요?</b><br>아니요. 사람마다 따로 암호화해 보관하고, 다른 사람은 볼 수 없습니다.</p>
+<p><b>무엇을 사라고 알려 주나요?</b><br>아니요. 정해진 규칙이 공개 자료로 계산한 결과를 보여 줄 뿐입니다. 판단은 본인이 합니다.</p>
+<p><b>가격이 증권사와 조금 달라요.</b><br>장중 가격은 약 15분 늦을 수 있습니다. 신호는 종가 기준입니다.</p>
+</div>
+
+<p class="fine">ZekiRex™는 투자자문업자가 아니며, 앱의 모든 표시는 정해진 규칙을 공개 자료에 적용한 결과입니다. 종목 추천이나 투자 권유가 아니고, 원금 손실이 날 수 있습니다. <a href="/disclaimer.html">면책 고지</a> · <a href="/guide.html">전체 사용법</a> · <a href="/index.html">zekirex.com</a> · <a href="/en/start.html">English</a></p>
+</div>
+<script>{const ua=navigator.userAgent,isA=/Android/i.test(ua);const set=k=>{['ios','and'].forEach(x=>{document.getElementById('t-'+x).setAttribute('aria-selected',x===k);document.getElementById('p-'+x).hidden=x!==k})};document.getElementById('t-ios').onclick=()=>set('ios');document.getElementById('t-and').onclick=()=>set('and');if(isA)set('and')}</script>
+</body></html>
