@@ -2790,7 +2790,7 @@
  ],
  "_curation": "2026-11-17 Rex: 사이트를 대표하는 영상만 싣는다. hidden=true 는 유튜브에만 둔다(주간 채점·종목 해부 등 중단·시기성 영상). 새 영상은 build·memory 시리즈만 자동 공개, 나머지는 hidden 으로 들어와 선별 후 공개.",
  "popularity": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "window_days": 28,
   "metric": "views",
   "rows": {
@@ -2878,10 +2878,6 @@
     298,
     1
    ],
-   "UbnkEbtTcIg": [
-    236,
-    0
-   ],
    "VLe3Surv92Y": [
     232,
     0
@@ -2896,6 +2892,10 @@
    ],
    "FDAhE002yVw": [
     188,
+    0
+   ],
+   "UbnkEbtTcIg": [
+    182,
     0
    ],
    "d31ikYzMljA": [
@@ -2922,12 +2922,12 @@
     131,
     0
    ],
-   "OZf_vlBiXH0": [
-    120,
-    0
-   ],
    "-HC6ESCp7VU": [
     100,
+    0
+   ],
+   "OZf_vlBiXH0": [
+    94,
     0
    ],
    "mhNQX2iYhS4": [
@@ -2963,15 +2963,15 @@
     1
    ],
    "rOsgdEIpkw8": [
-    43,
+    40,
     0
    ],
    "IN7Cw2sJ06A": [
-    39,
+    37,
     0
    ],
    "TSExHEMNysU": [
-    33,
+    31,
     0
    ],
    "SoKNh9_6t1U": [
@@ -2986,12 +2986,12 @@
     16,
     0
    ],
-   "M7Z_ntzRwo4": [
-    11,
-    0
-   ],
    "u02qE30XOeE": [
     10,
+    0
+   ],
+   "M7Z_ntzRwo4": [
+    9,
     0
    ],
    "ZPmVJATK6kU": [
@@ -3007,7 +3007,7 @@
     0
    ],
    "YyEblSA_vtg": [
-    7,
+    6,
     0
    ],
    "wdxSLG-qqPk": [
