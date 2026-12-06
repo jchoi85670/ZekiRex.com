@@ -122,252 +122,147 @@
 @media (max-width:720px){.guide .two{grid-template-columns:1fr}.guide table{font-size:14px}.guide .num{white-space:normal}.guide th,.guide td{padding:8px 5px}}
 </style>
 
+<style id="gdcss">.gd table{border-collapse:collapse;width:100%;max-width:900px;margin:10px 0 6px;font-size:15px}
+.gd th,.gd td{border-bottom:1px solid #E3E7EE;padding:8px 7px;text-align:left;vertical-align:top}.gd th{color:#6B7380;font-weight:600;font-size:13px}
+.gd .gfig{margin:14px 0;max-width:430px}.gd .gfig img{width:100%;height:auto;border-radius:14px;border:1px solid #E3E7EE;display:block}.gd .gfig figcaption{font-size:13.5px;color:#6B7380;margin-top:6px}
+.gd .gnote{background:#FFF8E6;border-radius:12px;padding:11px 14px;max-width:760px;color:#5A4500;font-size:14.5px;line-height:1.55;margin:10px 0}
+.gd code{font-size:13px;background:#F2F4F7;border-radius:6px;padding:1px 5px}
+@media (max-width:720px){.gd table{font-size:14px}.gd th,.gd td{padding:7px 4px}}</style>
 <h1>ZekiRex™ 앱 사용 설명서</h1>
-<div class="upd mono" data-upd="1" style="font-size:13px;opacity:.72;margin-top:10px">마지막 갱신 2026-11-30</div>
-<p class="lead">ZekiRex™ 앱은 <b>강한 주식을, 정해진 때에, 정해진 기준으로</b> 보는 ZekiRex™의 규칙을 매일 미국 약 2,400종목·한국 약 380종목에 똑같이 적용해 보여 주는 도구입니다. 이 쪽은 ① 앱이 무엇을 하려는지 ② 어떤 생각으로 만들었는지 ③ 무엇을 근거로 삼았는지 ④ 화면을 어떻게 읽고 쓰는지 순서로 설명합니다.</p>
-<!--zrg:share-->
-<div style="border:1px solid #d9d4c7;border-radius:14px;padding:16px 18px;margin:18px 0;background:#faf8f3">
-<p style="margin:0 0 6px;font-weight:700">내 주식과 시장을 규칙으로 해부해 보여 드립니다. 결정은 당신이 합니다.</p>
-<table style="width:100%;font-size:14px;margin:8px 0"><tr><th style="text-align:left">질문</th><th style="text-align:left">ZekiRex™가 보여 주는 것</th></tr>
-<tr><td>① 지금 시장 어때?</td><td>시장 단계(조정 → 랠리 시도 → 팔로우 스루 → 상승) · 시장 체력 5단계 · 「지금 어디?」 계단과 지금 할 일</td></tr>
-<tr><td>② <b>내 주식, 들고 갈까 팔까?</b></td><td>종목마다 여유 · 매도선 근처 · 매도선 아래, 걱정할 종목이 맨 위</td></tr>
-<tr><td>③ 살 만한 게 있나?</td><td>규칙을 통과한 종목, 차트 위 패턴 · 신호 표시</td></tr>
-<tr><td>④ 한국 · 미국 둘 다 편하게?</td><td>한 앱에서 두 시장, 하루 5분</td></tr></table>
-<p style="margin:8px 0 0">📄 <a href="/assets/guide_share_ko.pdf" download>공유용 설명서 PDF 받기 (한국어)</a> · <a href="/assets/guide_share_en.pdf" download>English PDF</a></p>
-</div>
-<!--/zrg:share-->
+<div class="upd mono" data-upd="1" style="font-size:13px;opacity:.72;margin-top:10px">마지막 갱신 2026-12-06</div>
+<p class="lead">지금 앱(메뉴 5개: 🏠 오늘 · 🌤️ 시장 · 💼 내 종목 · 💡 아이디어 · 🧪 모델 포트폴리오)에 맞춘 사용법입니다. 그림은 휴대폰 화면 그대로입니다. 앱 안에서는 오늘 탭 맨 아래 <b>「📘 사용법」</b>으로 같은 내용을 엽니다.</p>
 <ul class="toc">
-<li><a href="#goal">1. 목표</a></li><li><a href="#philosophy">2. 철학</a></li><li><a href="#evidence">3. 근거</a></li><li><a href="#start">4. 시작하기</a></li><li><a href="#menu">5. 메뉴 8개</a></li><li><a href="#assets">6. 내 자산 관리</a></li><li><a href="#stock">7. 종목 화면</a></li><li><a href="#chart">8. 차트 읽기 (①②③·그림)</a></li><li><a href="#tools">9. 편하게 보는 기능</a></li><li><a href="#habits">10. 잘 쓰는 법</a></li><li><a href="#faq">11. 자주 묻는 질문</a></li><li><a href="#changes">12. 최근 바뀐 것</a></li>
+<li><a href="#what">1. ZekiRex™ 앱은 무엇인가</a></li><li><a href="#start">2. 시작하기 · 홈 화면에 앱처럼 두기</a></li><li><a href="#tabs">3. 메뉴 5개 한눈에</a></li><li><a href="#today">4. 🏠 오늘</a></li><li><a href="#market">5. 🌤️ 시장 — 날씨 · 돈의 흐름 · 뉴스</a></li><li><a href="#mine">6. 💼 내 종목</a></li><li><a href="#ideas">7. 💡 아이디어</a></li><li><a href="#model">8. 🧪 모델 포트폴리오</a></li><li><a href="#stock">9. 종목 화면 · 차트 읽기</a></li><li><a href="#faq">10. 자주 묻는 질문</a></li><li><a href="#changes">11. 최근 바뀐 것</a></li>
 </ul>
-
-<details class="zf"><summary>1. 이 앱이 이루려는 것</summary><div class="zfb"><h2 id="goal">1. 이 앱이 이루려는 것</h2>
-<div class="cards">
-<div class="card"><b>🎯 시장보다 나은 장기 수익</b><span>기준은 S&amp;P 500(VOO)과 나스닥 100(QQQM)입니다. 이 둘을 꾸준히 이기지 못하면 지수를 사는 게 낫습니다.</span></div>
-<div class="card"><b>🛡️ 큰 손실은 작게</b><span>한 번 크게 잃으면 되찾기 어렵습니다(−50%는 +100%가 있어야 원래대로). 그래서 파는 선을 먼저 정합니다.</span></div>
-<div class="card"><b>🧭 감정 대신 규칙</b><span>"더 오를 것 같아서", "아까워서"를 빼고, 누구에게나 같은 숫자로 같은 결론을 보여 줍니다.</span></div>
-<div class="card"><b>⏱️ 하루 몇 분</b><span>장 마감 뒤 매일 자동으로 다시 계산합니다. 사용자는 결과를 보고 판단만 하면 됩니다.</span></div>
-</div>
-
-</div></details><details class="zf"><summary>2. 철학 — 어떤 생각으로 만들었나</summary><div class="zfb"><h2 id="philosophy">2. 철학 — 어떤 생각으로 만들었나</h2>
-<p>ZekiRex™는 윌리엄 오닐(CAN SLIM)과 마크 미너비니(SEPA)로 이어지는 <b>추세·돌파 투자</b>의 큰 생각 위에 있습니다. 책의 규칙을 그대로 쓰지 않고, 우리만의 방식으로 하나하나 숫자로 시험해서 이긴 것만 남겼습니다. 구체적인 기준값과 계산식은 ZekiRex™의 영업 비밀이라 공개하지 않습니다.</p>
-<div class="cards">
-<div class="card"><b>① 이미 강한 것을 본다</b><span>싸 보이는 약한 주식보다, 시장이 이미 고른 강한 주식을 봅니다. 앱의 <b>RS 점수</b>(1~99)가 그 강도를 보여 줍니다.</span></div>
-<div class="card"><b>② 쉬었다가 뚫는 날</b><span>충분히 쉰 뒤(바닥 다지기) 위로 뚫고 나오는 날을 신호로 봅니다. 이미 지나간 돌파는 쫓아가지 않습니다.</span></div>
-<div class="card"><b>③ 틀리면 빨리, 맞으면 길게</b><span>사기 전에 손절가를 먼저 정하고, 오른 뒤에는 정해 둔 매도선까지 들고 갑니다. 앱이 두 값을 함께 보여 줍니다.</span></div>
-<div class="card"><b>④ 과열은 조심</b><span>너무 빨리 오른 꼭지(과열 꼭지)는 경고로 표시합니다.</span></div>
-<div class="card"><b>⑤ 시장이 나쁘면 쉰다</b><span>「지금 어디?」가 1 기다림이면 새로 사지 않고 기다립니다. 2 발 담그기가 되면 작게, 1종목부터.</span></div>
-<div class="card"><b>⑥ 숫자로 증명된 것만</b><span>그럴듯해도 시험에서 지는 규칙은 넣지 않습니다.</span></div>
-</div>
-
-</div></details><details class="zf"><summary>3. 근거 — 어떻게 검증하나</summary><div class="zfb"><h2 id="evidence">3. 근거 — 어떻게 검증하나</h2>
-<p>모든 규칙은 채택 전에 오랜 기간의 미국·한국 주가 자료로 <b>반복 시뮬레이션과 짝 비교</b>를 거칩니다. 기준은 늘 같은 기간의 S&amp;P 500(VOO)과 나스닥 100(QQQM)입니다. 이기지 못하는 변경은 버립니다.</p>
-<p>그리고 백테스트보다 더 무겁게 보는 것은 <b>실제 기록</b>입니다. 앱의 <b>🧪 모델 포트폴리오</b>는 같은 규칙만으로 가상 $100,000을 굴리며, 2026-11-11부터 날마다 그대로 공개합니다(11/18까지 −0.8%, 같은 기간 VOO −3.9% · QQQ −4.5%).</p>
-<div class="note"><b>한계도 밝힙니다.</b> 과거 자료로 한 시험은 미래를 보장하지 않습니다. 수수료·세금·체결 차이도 일부만 반영됩니다. 그래서 모델 포트폴리오의 실제 기록으로 계속 확인합니다.</div>
-
-</div></details><details class="zf"><summary>4. 시작하기</summary><div class="zfb"><h2 id="start">4. 시작하기</h2>
+<div class="gd">
+<details class="zf"><summary>1. ZekiRex™ 앱은 무엇인가</summary><div class="zfb"><h2 id="what">1. ZekiRex™ 앱은 무엇인가</h2>
+<p>ZekiRex™ 앱은 미국 약 2,400종목 · 한국 약 390종목을 장 마감 뒤 매일 같은 방법으로 살펴보고, 그 결과를 <b>정보와 아이디어</b>로 보여 주는 도구입니다. 시장 분위기, 돈이 몰리는 업종, 내 종목의 소식, 차트 모양을 한 앱에서 봅니다.</p>
+<div class="gnote">앱의 모든 표시는 정해진 방법을 공개 자료에 기계적으로 적용한 결과입니다. 종목 추천이나 투자 권유가 아니고, 원금 손실이 날 수 있습니다. 결정과 책임은 본인에게 있습니다. 시세는 약 15분 늦을 수 있습니다.</div>
+</div></details>
+<details class="zf"><summary>2. 시작하기 · 홈 화면에 앱처럼 두기</summary><div class="zfb"><h2 id="start">2. 시작하기 · 홈 화면에 앱처럼 두기</h2>
 <table>
-<tr><th style="width:18%">단계</th><th>하는 일</th></tr>
-<tr><td>① 가입</td><td><b>app.zekirex.com/join</b>에서 이메일만 넣으면 됩니다(무료 시험판, 남은 자리 한정).</td></tr>
-<tr><td>② 로그인</td><td><b>app.zekirex.com</b>을 열고 이메일을 넣으면 1회용 코드가 메일로 옵니다. 비밀번호는 없습니다. <b>가입할 때는 메일이 오지 않습니다</b> — 코드는 로그인할 때 옵니다(안 보이면 스팸함 확인).</td></tr>
-<tr><td>③ 언어</td><td>오른쪽 아래 <b>한 | EN</b> 버튼으로 한국어·영어를 바꿉니다.</td></tr>
-<tr><td>④ 홈 화면에 추가</td><td>아이폰 Safari → 공유 → 「홈 화면에 추가」. 앱처럼 열립니다.</td></tr>
-<tr><td>⑤ 의견</td><td>아래 띠의 <b>의견 보내기</b>로 바로 보내 주세요. 시험판 기간에는 거의 매일 고칩니다.</td></tr>
+<tr><th style="width:22%">할 일</th><th>방법</th></tr>
+<tr><td>가입 · 로그인</td><td><b>app.zekirex.com</b> 에서 이메일을 넣으면 1회용 코드가 메일로 옵니다. 비밀번호는 없습니다. 메일이 안 보이면 스팸함을 보세요.</td></tr>
+<tr><td>📱 아이폰</td><td><b>Safari</b>로 app.zekirex.com 을 열고 로그인 → 아래쪽 <b>공유 버튼 ⬆︎</b>(새 Safari 는 <b>⋯</b> → <b>공유</b>) → 목록을 내려 <b>「홈 화면에 추가」</b> → 추가. <b>「북마크 추가」가 아닙니다.</b> 크롬을 쓰면 주소창 옆 공유 ⬆︎ → 「홈 화면에 추가」.</td></tr>
+<tr><td>🤖 안드로이드</td><td>크롬에서 열고 화면 아래 <b>「앱 설치」</b>, 또는 오른쪽 위 <b>⋮ → 「홈 화면에 추가」(「앱 설치」)</b>. 삼성 인터넷은 ≡ → 「현재 페이지 추가」 → 홈 화면.</td></tr>
+<tr><td>💡 도움말</td><td>앱 아래쪽 <b>「📲 ZekiRex™ 앱처럼 쓰기 → 방법 보기」</b>를 누르면 폰에 맞는 그림 안내가 열립니다. 꼭 <b>먼저 로그인한 다음</b> 아이콘을 추가하세요.</td></tr>
+<tr><td>한 | EN</td><td>위쪽 오른쪽 <b>한 | EN</b> 단추로 한국어 · 영어를 바꿉니다. 종목 이름·뉴스 제목도 그 언어로 바뀝니다.</td></tr>
+<tr><td>의견 보내기</td><td>화면 아래 띠의 파란 <b>「의견 보내기」</b>. 시험판 기간에는 보통 그날 고칩니다.</td></tr>
 </table>
-
-</div></details><details class="zf"><summary>5. 메뉴 8개</summary><div class="zfb"><h2 id="menu">5. 메뉴 8개</h2>
-<figure><img src="/assets/guide_menu_ko.jpg" alt="ZekiRex 메뉴 8개" loading="lazy"><figcaption>휴대폰에서는 4×2 아이콘, PC에서는 위쪽 한 줄 막대로 보입니다.</figcaption></figure>
+</div></details>
+<details class="zf"><summary>3. 메뉴 5개 한눈에</summary><div class="zfb"><h2 id="tabs">3. 메뉴 5개 한눈에</h2>
 <table>
-<tr><th style="width:24%">메뉴</th><th>무엇을 보여 주나</th><th style="width:30%">이렇게 쓰세요</th></tr>
-<tr><td>🏠 오늘</td><td>미국·한국 시장 상태, 지금 시장이 과거 어느 하락과 닮았나(한 줄), 오늘의 신호(급한 순서), 이번 주 일정·뉴스</td><td>하루에 한 번 먼저 여는 곳</td></tr>
-<tr><td>💼 내 자산</td><td>내가 넣은 보유 종목의 손익, 종목별 <b>보유 성적표</b>, <b>계좌별 기간 변화</b>(1일~전체), 💰 실현 손익 · 📜 거래 기록 표(칸 제목으로 정렬), VOO·QQQM·SMH와 비교 그래프</td><td>넣기·고치기·지우기는 <a href="#assets">6. 내 자산 관리</a></td></tr>
-<tr><td>🧪 모델 포트폴리오</td><td>ZekiRex™ 규칙만으로 굴리는 가상 $100,000 계좌의 날마다 기록·보유 종목 (기간: 1개월 · 3개월 · 올해 · 1년 · 시작부터)</td><td>규칙이 실제로 통하는지 보는 성적표</td></tr>
-<tr><td>🌤️ 시장 날씨</td><td><b>「지금 어디?」</b> 계단(아래 그림) · 지수 카드마다 시장 단계와 <b>시장 체력</b> 5단계(매우 약함 · 약함 · 보통 · 튼튼 · 과열) · ZekiRex™ 마켓 X-레이(이번 하락이 과거 어느 하락과 닮았나) · 금리·환율·원자재 시세판</td><td>빨간 테두리 단계의 <b>「👉 지금 할 일」</b>부터. 「기다림」이면 새로 사지 않음</td></tr>
-<tr><td>🔥 돈의 흐름</td><td>오늘 가장 강한·약한 업종, <b>업종 순위</b>(순위 = 업종 안 종목들이 3~12개월 동안 얼마나 올랐나, 최근 3개월을 두 배로 · 3주 = 순위 변화 · 3개월 = 등락 · 체력 = 업종 안 종목 중 50일선 위 비율 · 5종목 이상 업종만), 🔥 <b>주도 업종</b>(순위 위쪽 + 업종 안 대부분 종목이 오름), 업종 칸 지도(1일~1년)</td><td><b>업종 이름을 누르면 그 안 종목 목록</b>(3개월 등락, 칸 이름을 누르면 다시 정렬). 매수 후보는 주도 업종에서 많이 나옴</td></tr>
-<tr><td>📰 뉴스</td><td><b>뉴스 열지도</b>(상자 크기 = 이 주제를 다룬 매체 수 · 색 = 지난 판보다 더 다루나(주황)·덜 다루나(파랑)), 지금 꼭 볼 5가지, 미국·한국 주요 뉴스(한국어판은 번역)</td><td>상자를 누르면 그 주제 기사 목록으로. 보유·관심 종목 뉴스는 꼬리표로 표시</td></tr>
-<tr><td>⭐ 종목</td><td>나라(한국 · 미국 · 전체) · 종류(규칙 통과 · 패턴 · 보유 · 관심) · 패턴(하이 타이트 플래그 · 급등 중 · 과열 꼭지 · 헤드앤숄더 탑)으로 골라 보기. 한국 종목은 <b>모양만</b> 보여 줌(매수·매도 말은 미국 종목에만)</td><td>매일 장 마감 뒤 새 목록. RS · 오늘 등락 · 가격 · 이름으로 정렬</td></tr>
-<tr><td>📈 차트</td><td>마지막에 본 종목 차트로 바로 이동</td><td>위쪽 찾기 칸에 이름·코드(한글·영어 모두)</td></tr>
+<tr><th style="width:26%">메뉴</th><th>무엇을 보나</th></tr>
+<tr><td>🏠 오늘</td><td>하루에 한 번 먼저 여는 곳 — 시장 날씨 한 줄, 🆕 새로워진 점, 오늘의 사건 1위, ⚡ 오늘 크게 움직인 내 종목</td></tr>
+<tr><td>🌤️ 시장</td><td>🌤️ 시장 날씨 · 🔥 돈의 흐름(업종 순위 · 히트맵 · 「왜 움직였나」) · 📰 뉴스</td></tr>
+<tr><td>💼 내 종목</td><td>내가 넣은 보유 종목과 계좌, 성과, 거래 기록, ☆ 관심 종목</td></tr>
+<tr><td>💡 아이디어</td><td>🎯 ZekiRex™ 25 · 📡 돌파 레이더 · 🔎 패턴 — 매일 장 마감 뒤 새로 고른 목록</td></tr>
+<tr><td>🧪 모델 포트폴리오</td><td>ZekiRex™ 방법만으로 굴리는 가상 $100,000 계좌의 날마다 공개 기록</td></tr>
 </table>
-<!--zrfig:menu2-->
-<div class="figs"><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_sector_ko.jpg" alt="🔥 돈의 흐름 — 업종 순위 (순위 · 3주 순위 변화 · 3개월 등락 · 체력, 🔥 주도 업종)" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>🔥 돈의 흐름 — 업종 순위 (순위 · 3주 순위 변화 · 3개월 등락 · 체력, 🔥 주도 업종)</figcaption></figure><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_sectorlist_ko.jpg" alt="업종 이름을 누르면 그 안 종목 목록 — 칸 이름을 누르면 다시 정렬" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>업종 이름을 누르면 그 안 종목 목록 — 칸 이름을 누르면 다시 정렬</figcaption></figure><figure style="max-width:430px;display:inline-block;vertical-align:top;margin:6px 10px 6px 0"><img src="/assets/guide_newsheat_ko.jpg" alt="📰 뉴스 열지도 — 상자 크기 = 다룬 매체 수 · 색 = 지난 판보다 더(주황)/덜(파랑) 다룸" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>📰 뉴스 열지도 — 상자 크기 = 다룬 매체 수 · 색 = 지난 판보다 더(주황)/덜(파랑) 다룸</figcaption></figure></div>
-<!--/zrfig:menu2-->
-<!--zrfig:grid-->
-<h3 id="grid">「지금 어디?」 읽기</h3>
-<figure style="max-width:800px"><img src="/assets/guide_step_ko.jpg" alt="지금 어디? — 한국·미국 계단" loading="lazy" style="width:100%;border:1px solid #e5e5ea;border-radius:10px"><figcaption>🌤️ 시장 날씨 맨 위. 아래 1에서 위로 올라가는 계단이고, 빨간 테두리가 지금 단계입니다 (2026-11-30 예).</figcaption></figure>
+<p>휴대폰에서는 위쪽 아이콘, PC에서는 위쪽 한 줄 막대입니다. 맨 위 찾기 칸에 종목 이름이나 코드(한글 · 영어 모두)를 치면 그 종목 화면으로 갑니다. <b>📊 비교</b>는 여러 종목 · ETF를 한 그래프에 겹쳐 봅니다.</p>
+</div></details>
+<details class="zf"><summary>4. 🏠 오늘</summary><div class="zfb"><h2 id="today">4. 🏠 오늘</h2>
+<figure class="gfig"><img src="/assets/guide_app_home_ko.jpg" alt="오늘 탭 위쪽 — 🆕 새로워진 점 카드, 처음 온 사람용 검색 카드, 오늘 한 줄 시장 날씨." loading="lazy"><figcaption>오늘 탭 위쪽 — 🆕 새로워진 점 카드, 처음 온 사람용 검색 카드, 오늘 한 줄 시장 날씨.</figcaption></figure>
 <table>
-<tr><th style="width:18%">단계</th><th>🇰🇷 한국</th><th>🇺🇸 미국</th></tr>
-<tr><td>4</td><td>상승 확인</td><td>—</td></tr>
-<tr><td>3</td><td>둘 다 켜짐</td><td>상승 확인</td></tr>
-<tr><td>2</td><td>발 담그기 (팔로우 스루 또는 계기판)</td><td>발 담그기</td></tr>
-<tr><td>1</td><td>기다림</td><td>기다림</td></tr>
+<tr><th style="width:30%">칸</th><th>뜻 · 쓰는 법</th></tr>
+<tr><td>🆕 새로워진 점</td><td>앱이 바뀐 날 맨 위에 한 번 보입니다. <b>「새 소식 전체」</b>로 지난 변경을 날짜순으로, <b>「닫기」</b>로 접습니다. 오늘 탭 맨 아래 <b>「🆕 새 소식 · 📘 사용법」</b> 줄에서 언제든 다시 엽니다.</td></tr>
+<tr><td>오늘 한 줄 시장 날씨</td><td>미국 · 한국 시장의 체력(매우 약함 ~ 과열 5칸)과 지금 시장 단계. <b>「시장 날씨 →」</b>를 누르면 자세히.</td></tr>
+<tr><td>오늘의 사건 1위</td><td>가장 많은 매체가 다룬 사건 한 줄과, 그 사건과 함께 움직인 업종 · 등락.</td></tr>
+<tr><td>⚡ 오늘 크게 움직인 내 종목</td><td>보유 · 관심 · 모델 · 아이디어 종목 가운데 오늘 크게 오르내린 것을 모아, 관련 뉴스 제목(없으면 「뉴스 없음」)과 함께 보여 줍니다.</td></tr>
+<tr><td>지수 · 성과 칸</td><td>S&amp;P 500 · 나스닥 · KOSPI · KOSDAQ, 내 계좌 · 모델 포트폴리오 · ZekiRex™ 25 성과(같은 기간 S&amp;P 와 나란히). 누르면 그 화면으로.</td></tr>
+<tr><td>이번 주 일정 · 뉴스</td><td>금리 결정 같은 큰 일정과 주요 뉴스.</td></tr>
 </table>
-<p>할 일은 지금 단계 아래 「👉 지금 할 일」 한 줄에 그대로 나옵니다. 큰 그림은 한국은 바닥 계기판, 미국은 마켓 X-레이로 봅니다. 단계가 바뀌면 할 일도 바뀝니다 — 앱·신문·사이트가 같은 계단을 씁니다.</p>
-<!--/zrfig:grid-->
-<figure><img src="/assets/guide_list_ko.jpg" alt="종목 목록 카드" loading="lazy"><figcaption>⭐ 종목 → 규칙 통과 (미국 종목). 1줄: 이름·최근 흐름·☆관심·＋기록 / 2줄: RS·가격·오늘 등락 / 3줄: 상태와 매수점까지 거리.</figcaption></figure>
-
-</div></details><details class="zf"><summary>6. 내 자산 관리 — 넣기 · 고치기 · 지우기</summary><div class="zfb"><!--zrg:assets-->
-<h2 id="assets">6. 내 자산 관리 — 넣기 · 고치기 · 지우기</h2>
-<p><b>💼 내 자산</b>은 내가 가진 주식을 넣어 두고, 종목 하나하나가 잘하고 있는지 보는 곳입니다. 넣지 않아도 스캔·차트·비교는 모두 쓸 수 있습니다. 증권 계좌에 연결하지 않고, 앱이 주문을 내지도 않습니다.</p>
-<h3>6-1. 한 종목 넣기</h3>
+</div></details>
+<details class="zf"><summary>5. 🌤️ 시장 — 날씨 · 돈의 흐름 · 뉴스</summary><div class="zfb"><h2 id="market">5. 🌤️ 시장 — 날씨 · 돈의 흐름 · 뉴스</h2>
+<p>시장 탭 위의 세 단추로 화면을 고릅니다: <b>🌤️ 시장 날씨 · 🔥 돈의 흐름 · 📰 뉴스</b>.</p>
+<h3>5-1. 🌤️ 시장 날씨</h3>
+<p>지수 카드마다 지금 시장 단계(랠리 시도 · 팔로우 스루 등), <b>시장 체력</b> 5단계, 고점에서 많이 빠진 종목 비율, 최근 지수가 큰 거래량으로 내린 날 수가 보입니다. 아래 <b>「지금 어디?」</b> 계단은 한국 · 미국 시장이 지금 몇 번째 칸에 있는지를 빨간 테두리로 표시합니다.</p><figure class="gfig"><img src="/assets/guide_app_mkt_ko.jpg" alt="🌤️ 시장 날씨 — 지수 카드와 시장 체력." loading="lazy"><figcaption>🌤️ 시장 날씨 — 지수 카드와 시장 체력.</figcaption></figure>
+<h3>5-2. 🔥 돈의 흐름 — 업종 순위와 히트맵</h3>
+<p>맨 위에는 오늘 가장 많이 오른 · 내린 업종. 그 아래 <b>업종 순위</b>는 <b>🇰🇷 한국 / 🇺🇸 미국</b> 탭으로 바꿔 봅니다. 순위 · 3주 동안의 순위 변화 · 3개월 등락 · 체력(업종 안에서 오르는 흐름에 있는 종목의 비율)을 한 줄에 보여 주고, 위쪽에서 업종 안 대부분 종목이 함께 오르는 업종에는 <b>🔥 주도</b> 표시가 붙습니다. 업종 이름을 누르면 그 업종 종목 목록이 열립니다.</p><figure class="gfig"><img src="/assets/guide_app_rank_ko.jpg" alt="업종 순위 — 🇰🇷/🇺🇸 탭, 🔥 주도 업종, 3주 순위 변화 · 3개월 · 체력." loading="lazy"><figcaption>업종 순위 — 🇰🇷/🇺🇸 탭, 🔥 주도 업종, 3주 순위 변화 · 3개월 · 체력.</figcaption></figure>
+<p><b>히트맵</b>(「돈이 어디로 갔나」)은 큰 업종을 상자로 그립니다. 상자 크기 = 업종 크기, 색 = 오르내림(한국어 화면은 빨강 = 오름 · 파랑 = 내림), 위의 <b>1일 · 1주 · 1개월 · 3개월 · 올해 · 1년</b> 단추로 기간을 바꿉니다. <b>아래 히트맵 두 개의 순서는 위에서 고른 업종 순위 탭(한국/미국)을 따릅니다.</b></p>
 <table>
-<tr><th style="width:8%">순서</th><th>하는 일</th></tr>
-<tr><td>1</td><td><b>「＋ 매수 · 매도 기록」</b>(처음이면 <b>「＋ 내 종목 넣기 →」</b>)을 누릅니다.</td></tr>
-<tr><td>2</td><td><b>계좌</b>를 고릅니다. 처음이면 계좌 이름을 마음대로 지으세요(예: 삼성증권, 미국 계좌). 계좌는 여러 개 만들 수 있습니다.</td></tr>
-<tr><td>3</td><td><b>종목</b> 칸에 글자를 치면 아래에 후보가 나옵니다. 코드(F, AAPL)로도, 이름(삼성, Apple)으로도 찾습니다. 후보를 누르면 들어갑니다.</td></tr>
-<tr><td>4</td><td><b>날짜 · 수량 · 가격(1주)</b>을 넣고 <b>저장</b>. 같은 종목을 또 사면 평단이 자동으로 다시 계산됩니다.</td></tr>
-<tr><td>5</td><td>판 것은 위에서 <b>매도</b>를 고르고 같은 방법으로 넣습니다. 실현 손익이 따로 쌓입니다.</td></tr>
-</table>
-<figure style="max-width:360px"><img src="/assets/guide_trade_ko.jpg" alt="종목 칸에 f 를 치면 후보가 나옵니다." loading="lazy"><figcaption>종목 칸에 f 를 치면 후보가 나옵니다.</figcaption></figure>
-<h3>6-2. 여러 종목을 한 번에 넣기</h3>
-<p>이미 여러 종목을 가지고 있으면 하나씩 넣지 않아도 됩니다. <b>「📥 가진 주식 한 번에 넣기」</b>(또는 「📥 여러 종목 한 번에 넣기」)를 누르면 <b>📥 여러 줄 넣기</b> 창이 열립니다. 넣을 계좌를 고르고(처음이면 계좌 이름을 지어 주세요), 한 줄에 하나씩 <b>종목, 날짜, 1주 가격, 수량</b> 순서로 붙여 넣으세요. 증권사에서 받은 표를 CSV 파일로 저장해 <b>「📄 CSV 파일 고르기」</b>로 넣어도 됩니다.</p>
-<table>
-<tr><th style="width:44%">이렇게 적으면</th><th>이렇게 들어갑니다</th></tr>
-<tr><td><code>AAPL, 2026-03-02, 185.5, 10</code></td><td>애플 10주를 2026-03-02에 1주 185.5에 삼</td></tr>
-<tr><td><code>삼성전자, 2026-11-08, 193600, 5</code></td><td>한국 종목은 이름으로 적어도 됩니다</td></tr>
-</table>
-<p>날짜·가격·수량 세 가지가 모두 있어야 합니다. 넣기 전에 읽은 결과와 <b>읽지 못한 줄</b>, 가격이 이상해 보이는 줄이 미리 보이니 고친 뒤 넣으세요.</p>
-<figure style="max-width:360px"><img src="/assets/guide_import_ko.jpg" alt="📥 여러 줄 넣기 — 한 줄에 하나: 종목, 날짜, 1주 가격, 수량." loading="lazy"><figcaption>📥 여러 줄 넣기 — 한 줄에 하나: 종목, 날짜, 1주 가격, 수량.</figcaption></figure>
-<h3>6-3. 고치기 · 지우기</h3>
+<tr><th style="width:18%">표시</th><th>뜻</th></tr>
+<tr><td>📰</td><td>그 업종이 크게 움직인 날, 그 이유가 될 만한 뉴스 제목을 찾았다는 뜻</td></tr>
+<tr><td>🔍</td><td>뉴스로는 이유가 보이지 않는다는 뜻 (그래도 상자를 누르면 그 업종 뉴스 · 종목을 볼 수 있음)</td></tr>
+</table><figure class="gfig"><img src="/assets/guide_app_heatmap_ko.jpg" alt="히트맵 — 상자 크기 = 업종 크기, 색 = 등락, 📰/🔍 표시." loading="lazy"><figcaption>히트맵 — 상자 크기 = 업종 크기, 색 = 등락, 📰/🔍 표시.</figcaption></figure>
+<p><b>상자를 누르면</b> 그 업종 창이 열립니다: 위에는 <b>이 업종 오늘 뉴스</b>(같은 사건 기사는 한 줄로 묶고 「매체 n곳 · n건 ▾」로 펼침), 아래에는 <b>업종 안 종목</b>(상대 강도 RS 순, 칸 이름을 누르면 다시 정렬). 실적 발표가 가까운 종목에는 <b>📅 실적 꼬리표</b>가 붙습니다.</p><figure class="gfig"><img src="/assets/guide_app_heattap_ko.jpg" alt="히트맵 상자를 누른 화면 — 이 업종 오늘 뉴스 + 업종 안 종목." loading="lazy"><figcaption>히트맵 상자를 누른 화면 — 이 업종 오늘 뉴스 + 업종 안 종목.</figcaption></figure>
+<p><b>「왜 움직였나」</b> 표는 오늘 많이 움직인 업종부터, 그 업종 큰 회사 이름과 오르내림 낱말이 함께 나온 뉴스 제목을 이유로 붙입니다. 찾지 못하면 「🔍 뉴스로는 이유가 안 보임」이라고 솔직하게 적습니다.</p><figure class="gfig"><img src="/assets/guide_app_why_ko.jpg" alt="「왜 움직였나」 — 업종 · 오늘 등락 · 이유(뉴스)." loading="lazy"><figcaption>「왜 움직였나」 — 업종 · 오늘 등락 · 이유(뉴스).</figcaption></figure>
+<h3>5-3. 📰 뉴스</h3>
+<p>맨 위 <b>뉴스 열지도</b>(상자 크기 = 이 주제를 다룬 매체 수, 색 = 지난 판보다 더 다루나 덜 다루나)와 <b>지금 꼭 볼 5가지</b>. 아래 <b>지금 뉴스</b>는 최근 24시간 기사를 이 순서로 묶습니다:</p>
+<p style="font-weight:700">💼 내 종목 › 🧪 모델 포트폴리오 › 💡 아이디어 › 🔥 주도 업종 › 🌐 큰 주제</p>
+<p>같은 사건을 여러 매체가 쓰면 <b>한 줄로 묶고</b> 「매체 n곳 · n건 ▾」를 누르면 펼쳐집니다. 「더 보기」로 더 봅니다.</p><figure class="gfig"><img src="/assets/guide_app_news_ko.jpg" alt="지금 뉴스 — 내 종목 › 모델 › 아이디어 › 주도 업종 › 큰 주제, 같은 사건 묶기." loading="lazy"><figcaption>지금 뉴스 — 내 종목 › 모델 › 아이디어 › 주도 업종 › 큰 주제, 같은 사건 묶기.</figcaption></figure>
+</div></details>
+<details class="zf"><summary>6. 💼 내 종목</summary><div class="zfb"><h2 id="mine">6. 💼 내 종목</h2>
+<p>내가 가진 주식을 넣어 두고 한눈에 보는 곳입니다. 넣지 않아도 다른 화면은 모두 쓸 수 있습니다. 앱은 증권 계좌에 연결하지 않고 주문을 내지도 않습니다.</p>
 <table>
 <tr><th style="width:30%">하고 싶은 일</th><th>방법</th></tr>
-<tr><td>수량·평단·산 날을 고치기</td><td>종목 옆 <b>✎</b> → 숫자를 고치고 <b>저장</b></td></tr>
-<tr><td>종목을 지우기</td><td>종목 옆 <b>✎</b> → <b>「🗑 이 종목 지우기」</b></td></tr>
-<tr><td>차트를 보다가 고치기</td><td>차트 화면 위의 <b>「✎ 보유 고치기」</b>(보유 중일 때), 없으면 <b>「＋ 보유 추가」</b></td></tr>
-<tr><td>계좌 이름 바꾸기 · 계좌 지우기</td><td>아래쪽 계좌 칸의 <b>「이름 바꾸기」 · 「계좌 지우기」</b></td></tr>
-<tr><td>방금 넣은 기록 되돌리기</td><td>「거래 기록」 맨 위 줄의 <b>「되돌리기」</b></td></tr>
-<tr><td>거래 기록을 파일로 받기</td><td><b>「거래 기록 내려받기 (CSV)」</b></td></tr>
+<tr><td>한 종목 넣기</td><td><b>「＋ … 기록」</b> 단추 → 계좌 고르기(처음이면 이름 짓기) → 종목 칸에 이름·코드를 치고 후보 누르기 → 날짜 · 수량 · 1주 가격 → 저장</td></tr>
+<tr><td>여러 종목 한 번에</td><td><b>「📥 여러 종목 한 번에 넣기」</b> — 한 줄에 하나씩 <code>종목, 날짜, 1주 가격, 수량</code> 을 붙여 넣거나 CSV 파일</td></tr>
+<tr><td>고치기 · 지우기</td><td>종목 옆 <b>✎</b>, 또는 종목 화면 위의 <b>「✎ 보유」</b> 단추</td></tr>
+<tr><td>계좌 보기</td><td>계좌 줄을 누르면 그 자리에서 그 계좌 종목이 펼쳐집니다</td></tr>
+<tr><td>성과 · 기록</td><td><b>📈 성과 · 시장 비교</b>(같은 기간 지수와 비교) · <b>📊 내 종목 차트</b> · <b>💰 실현 손익</b> · <b>📜 거래 기록</b>(내려받기 CSV)</td></tr>
+<tr><td>📋 보유 표시 · ☆ 관심</td><td>내 종목만 모아 차트 모양 · 소식을 보고, 관심 종목을 따로 모읍니다. 종목 화면의 <b>☆ 관심</b>으로 더합니다.</td></tr>
+<tr><td>🔒 내 기록 보관</td><td>화면 아래 띠의 <b>⋯ → 🔒 내 기록 보관</b>: 서버에 사람마다 따로 암호화해 보관(기본) · 이 기기에만 보관 · 백업 파일 · 전부 지우기</td></tr>
 </table>
-<p>✎ 는 보유 성적표, 계좌 표, 종목별 수익률 막대, 위쪽 계좌 줄을 펼친 곳 어디에나 있습니다.</p>
-<figure style="max-width:360px"><img src="/assets/guide_edit_ko.jpg" alt="✎ 를 누르면 수량·평단·산 날을 고치거나 지울 수 있습니다." loading="lazy"><figcaption>✎ 를 누르면 수량·평단·산 날을 고치거나 지울 수 있습니다.</figcaption></figure>
-<h3>6-4. 계좌별로 보기</h3>
-<p>맨 위의 <b>계좌 줄</b>(예: 미국 계좌 $11,784)을 누르면 그 자리에서 그 계좌의 종목이 펼쳐집니다. 종목마다 지금 가격, 오늘 등락, 산 뒤 수익률이 보이고, 종목을 누르면 차트로 갑니다.</p>
-<figure style="max-width:360px"><img src="/assets/guide_peek_ko.jpg" alt="계좌 줄을 누르면 그 계좌의 종목이 바로 펼쳐집니다." loading="lazy"><figcaption>계좌 줄을 누르면 그 계좌의 종목이 바로 펼쳐집니다.</figcaption></figure>
-<h3>6-5. 보유 성적표 읽기</h3>
-<p>종목이 많아도 한 표에서 봅니다. 색이 진할수록 많이 움직인 것입니다. 기본 순서는 <b>먼저 볼 순</b>(매도선 아래 → 매도선 근처 → 지수에 많이 뒤진 순)이고, 칸 제목을 누르면 그 기준으로 다시 줄을 섭니다.</p>
+</div></details>
+<details class="zf"><summary>7. 💡 아이디어</summary><div class="zfb"><h2 id="ideas">7. 💡 아이디어</h2>
+<figure class="gfig"><img src="/assets/guide_app_ideas_ko.jpg" alt="아이디어 탭 — 🎯 ZekiRex™ 25 · 📡 돌파 레이더 · 🔎 패턴, 나라 · 종류로 골라 보기." loading="lazy"><figcaption>아이디어 탭 — 🎯 ZekiRex™ 25 · 📡 돌파 레이더 · 🔎 패턴, 나라 · 종류로 골라 보기.</figcaption></figure>
+<p>매일 장 마감 뒤 미국 · 한국 전 종목을 같은 방법으로 살펴 고른 <b>목록</b>입니다. 위의 <b>나라(🇰🇷 · 🇺🇸 · 전체)</b>와 <b>종류</b> 단추로 고릅니다. 목록은 종목 추천이 아니라 정해진 방법 · 차트 모양에 맞는 종목을 보여 주는 정보입니다.</p>
 <table>
-<tr><th style="width:22%">칸</th><th>뜻</th></tr>
-<tr><td>오늘 · 1주 · 1개월</td><td>그 종목 주가가 그 기간에 오르내린 폭</td></tr>
-<tr><td>산 뒤</td><td>내 평단 대비 수익률</td></tr>
-<tr><td>지수 대비 (PC)</td><td>처음 산 날부터 같은 기간의 지수(미국 S&amp;P 500 · 한국 코스피)보다 얼마나 앞서거나 뒤졌는지</td></tr>
-<tr><td>매도선</td><td>ZekiRex™ 규칙의 매도선에서 얼마나 떨어져 있는지: <b>여유 · 매도선 근처 · 매도선 아래</b></td></tr>
-<tr><td>비중 · 손익 (PC)</td><td>그 종목이 차지하는 몫과 벌거나 잃은 금액</td></tr>
+<tr><th style="width:28%">목록</th><th>무엇인가</th></tr>
+<tr><td>🎯 ZekiRex™ 25</td><td>모델 포트폴리오 엔진이 지켜보는 <b>다음 후보</b> 목록. 「📅 오늘 바뀐 것」(🆕 새로 들어옴 · ❌ 빠짐)과 목록에 오른 종목들의 그 뒤 성적(같은 기간 S&amp;P 500 과 비교)도 공개합니다.</td></tr>
+<tr><td>📡 돌파 레이더</td><td>최근 며칠 사이 바닥 다지기(베이스)를 뚫고 올라온 종목. 두 칸으로 나뉩니다 —<br><b>🚀 막 돌파</b>: 최근 돌파한 종목과 돌파한 날, 돌파 지점(피벗) 대비 지금 위치<br><b>⏳ 돌파 형성 중</b>: 아직 바닥 안에 있으면서 돌파 지점에 가까이 온 종목과 남은 거리</td></tr>
+<tr><td>🔎 패턴</td><td>차트 모양(컵 위드 핸들 · 평평한 바닥 등)으로 고른 종목</td></tr>
 </table>
-<div class="note">매도선은 규칙이 계산한 선이며 「팔아라」는 권유가 아닙니다. 이 규칙으로 사지 않은 종목(오래 가져갈 종목 등)은 참고로만 보세요.</div>
-<figure style="max-width:360px"><img src="/assets/guide_score_ko.jpg" alt="보유 성적표 (휴대폰). 색으로 약한 종목이 먼저 보입니다. 예시 계좌입니다." loading="lazy"><figcaption>보유 성적표 (휴대폰). 색으로 약한 종목이 먼저 보입니다. 예시 계좌입니다.</figcaption></figure>
-<h3>6-6. 내 기록은 어디에 보관되나</h3>
-<p>화면 아래 띠의 <b>「🔒 내 기록 보관」</b>에서 고릅니다.</p>
+<p>표 머리(종목 · 돌파일 · 지금 · 돌파 지점 대비 · RS)를 누르면 그 기준으로 정렬되고, 다시 누르면 반대로 정렬됩니다. 종목을 누르면 종목 화면으로 가고, 아래 <b>◀ · ▶</b>로 목록을 이어 봅니다. <b>RS</b>(상대 강도, 1~99)는 그 종목이 시장보다 얼마나 강했는지입니다.</p>
+</div></details>
+<details class="zf"><summary>8. 🧪 모델 포트폴리오</summary><div class="zfb"><h2 id="model">8. 🧪 모델 포트폴리오</h2>
+<figure class="gfig"><img src="/assets/guide_app_model_ko.jpg" alt="모델 포트폴리오 — 가상 $100,000, VOO · QQQM · SMH 와 나란히." loading="lazy"><figcaption>모델 포트폴리오 — 가상 $100,000, VOO · QQQM · SMH 와 나란히.</figcaption></figure>
+<p>ZekiRex™ 방법만으로 가상 $100,000을 굴리는 <b>기록</b>입니다(2026-11-11 시작). 사고판 날 바로 공개하고, 매일 장 마감 뒤 갱신합니다. 기간(1개월 · 3개월 · 올해 · 1년 · 시작부터)을 고르면 같은 기간 <b>VOO(S&amp;P 500) · QQQM(나스닥 100) · SMH(반도체)</b>와 나란히 보여 줍니다. 지금 들고 있는 종목, 대기 자금, 모든 거래 기록이 그대로 보입니다. 규칙의 내용은 공개하지 않습니다.</p>
+<div class="gnote">모델 포트폴리오는 앱이 하는 일을 보여 주는 공개 기록이며, 따라 하라는 뜻이 아닙니다. 과거 기록은 미래를 보장하지 않습니다.</div>
+</div></details>
+<details class="zf"><summary>9. 종목 화면 · 차트 읽기</summary><div class="zfb"><h2 id="stock">9. 종목 화면 · 차트 읽기</h2>
+<p>찾기 칸이나 목록에서 종목을 누르면 종목 화면이 열립니다. <b>미국 종목과 한국 종목의 차트는 똑같이</b> 그려집니다(패턴 이름, 바닥 돌파 ◆, FTD 꼬리표 모두).</p>
 <table>
-<tr><th style="width:30%">방식</th><th>설명</th></tr>
-<tr><td>서버에 암호화해 보관 (기본)</td><td>사람마다 따로 암호화합니다. 다른 사용자는 볼 수 없고, 같은 로그인이면 다른 기기에서도 보입니다.</td></tr>
-<tr><td>이 기기에만 보관</td><td>서버에는 저장하지 않습니다. 이 브라우저에만 있으므로 브라우저 자료를 지우거나 기기를 바꾸면 사라집니다. <b>백업 파일</b>을 받아 두세요.</td></tr>
-<tr><td>내 기록 전부 지우기</td><td>보유·거래·관심 종목을 모두 지웁니다. 되돌릴 수 없습니다.</td></tr>
+<tr><th style="width:28%">부분</th><th>뜻</th></tr>
+<tr><td>맨 위</td><td>이름 · 지금 가격 · 오늘 등락, 52주 고점 대비, 업종, 올해 · 1년 수익률. <b>★ 관심 · 📊 비교 · ✎ 보유</b> 단추.</td></tr>
+<tr><td>회사 체력 표</td><td>거래량, 상대 강도 RS, 이익 성장 · 수익성, 실적일(예상), 배당, PBR · P/E 등. 아래 분기 · 연간 실적 표.</td></tr>
+<tr><td>일 · 주 · 월</td><td>봉 종류. <b>⛶ 차트만</b> = 차트만 화면 가득(다른 종목은 🔍로 바로), <b>⋯ 더보기</b> = 차트 설정 · 이동평균선.</td></tr>
+<tr><td>패턴 이름</td><td>차트 위 파란 글씨: 컵 위드 핸들 · 평평한 바닥 등 그 모양의 이름과 단계. 점선 = 그 바닥의 윗선.</td></tr>
+<tr><td>◆ 돌파</td><td>바닥 다지기의 윗선(돌파 지점, 피벗)을 가격이 뚫고 올라온 자리와 그 가격. 파란 점선 = 돌파 지점.</td></tr>
+<tr><td>FTD 꼬리표</td><td>지수의 <b>팔로우 스루 날</b>(하락 뒤 상승이 확인된 날). 뒤 글자는 어느 지수인지(S = S&amp;P 500, N = 나스닥, K = KOSPI, Q = KOSDAQ).</td></tr>
+<tr><td>Ⓓ · Ⓔ 동그라미</td><td>배당(D) · 실적 발표(E). 누르면 날짜 · 금액 · EPS 변화.</td></tr>
+<tr><td>거래량 · RS 칸</td><td>막대 = 거래량(평소와 비교한 %), 아래 선 = RS. 「가격 로그 · 거래량 로그 · RS 로그」로 눈금 바꾸기.</td></tr>
+<tr><td>📰 최근 기사</td><td>그 종목의 최근 기사 제목.</td></tr>
 </table>
-<!--/zrg:assets-->
-
-</div></details><details class="zf"><summary>7. 종목 화면 읽기</summary><div class="zfb"><h2 id="stock">7. 종목 화면 읽기</h2>
-<div>
+<p>차트에 손가락(커서)을 대면 그날의 날짜 · 시가 · 고가 · 저가 · 종가 · 거래량이 보입니다. 차트의 표시는 모두 정해진 방법을 그린 정보이며 주문 신호가 아닙니다.</p>
+</div></details>
+<details class="zf"><summary>10. 자주 묻는 질문</summary><div class="zfb"><h2 id="faq">10. 자주 묻는 질문</h2>
 <table>
-<tr><th>자리</th><th>뜻</th></tr>
-<tr><td>◀ ▶ 🏠 🔍</td><td>뒤로·앞으로(본 종목 순서), 홈, 찾기</td></tr>
-<tr><td>☆ 관심 · ＋ 기록</td><td>관심 목록에 넣기 / 내가 사고판 것 적기(내 자산에 반영)</td></tr>
-<tr><td>● 상태 이름</td><td>아래 7단계 중 하나. ⓘ를 누르면 이유</td></tr>
-<tr><td>한 줄 설명</td><td>왜 그 상태인지, 매수점·손절가·바닥 다지기 정보</td></tr>
-<tr><td>신호 띠</td><td>최근(일봉 10일·주봉 3주) 새 신호. 없으면 「새 신호 없음」</td></tr>
-<tr><td>칸 4개</td><td>가격(장중 약 15분 지연) · RS(20일 전과 비교 ↑↓) · 52주 고점 대비</td></tr>
+<tr><th style="width:34%">질문</th><th>답</th></tr>
+<tr><td>종목을 추천해 주나요?</td><td>아니요. 앱은 정해진 방법을 공개 자료에 적용한 <b>정보와 아이디어</b>만 보여 줍니다. 결정은 본인이 합니다.</td></tr>
+<tr><td>자료는 언제 바뀌나요?</td><td>목록 · 순위는 매일 장 마감 뒤, 가격은 장중 약 15분 늦게, 뉴스는 수시로.</td></tr>
+<tr><td>내 기록은 누가 보나요?</td><td>본인만 봅니다. 사람마다 따로 암호화해 보관하고, 이 기기에만 보관할 수도 있습니다.</td></tr>
+<tr><td>규칙을 알려 주나요?</td><td>기준값과 계산식은 ZekiRex™의 영업 비밀이라 공개하지 않습니다. 결과(목록 · 차트 표시 · 모델 포트폴리오 기록)는 모두 공개합니다.</td></tr>
+<tr><td>무엇이 바뀌었는지 어디서 보나요?</td><td>오늘 탭 맨 위 🆕 카드나 맨 아래 <b>「🆕 새 소식」</b>.</td></tr>
 </table>
-</div>
-<table>
-<tr><th style="width:26%">상태</th><th>뜻</th></tr>
-<tr><td><span class="pill" style="background:#1A7F37">매수</span></td><td>오늘 규칙의 매수 신호가 나옴. 손절가를 함께 표시</td></tr>
-<tr><td><span class="pill" style="background:#B26A00">매수 대기</span></td><td>조건은 맞고 매수점 가까이 있음. 돌파하는 날이 신호 날</td></tr>
-<tr><td><span class="pill" style="background:#0A84FF">보유</span></td><td>돌파 날이 지남 — 이미 가진 사람은 들고 가고, 새로 따라 사지는 않음</td></tr>
-<tr><td><span class="pill" style="background:#8E8E93">관찰</span></td><td>아직 조건이 덜 맞음</td></tr>
-<tr><td><span class="pill" style="background:#C77C02">줄이기</span></td><td>추세가 약해짐 — 새 매수 신호 없음</td></tr>
-<tr><td><span class="pill" style="background:#C62828">매도 · 회피</span></td><td>규칙의 매도선 아래, 과열 꼭지, 또는 약한 추세</td></tr>
-<tr><td><span class="pill" style="background:#6B7380">시장 하락기</span></td><td>시장 전체가 하락기 — 신규 매수 쉬기</td></tr>
-</table>
-<p>매수·매도 상태는 미국 종목에만 씁니다. 한국 종목은 차트 모양(패턴)만 보여 줍니다.</p>
-
-</div></details><details class="zf"><summary>8. 차트 읽기 — ①②③과 작은 그림</summary><div class="zfb"><h2 id="chart">8. 차트 읽기 — ①②③과 작은 그림</h2>
-<figure><img src="/assets/guide_chart_ko.jpg" alt="차트" loading="lazy"><figcaption>표시는 모두 차트 맨 위 줄에 모여 있고, 가는 점선이 실제 자리를 가리킵니다. 가격·거래량은 아무것도 가리지 않습니다.</figcaption></figure>
-<h3>①②③ — 신호의 순서</h3>
-<table>
-<tr><th style="width:16%">번호</th><th>뜻</th><th>예</th></tr>
-<tr><td><b style="font-size:20px">①</b></td><td><b>시작</b> — 무언가가 시작된 날</td><td>주황 ① = 급등 시작(과열 꼭지로 가는 첫날)</td></tr>
-<tr><td><b style="font-size:20px">②</b></td><td><b>신호</b> — 규칙이 행동을 말하는 날. <span style="color:#1A7F37;font-weight:700">초록 = 매수</span>, <span style="color:#C62828;font-weight:700">빨강·분홍·갈색 = 매도·경고</span></td><td>초록 ② = 패턴 돌파 매수 · 분홍 ② = 과열 꼭지 매도 · ②+// = 위 채널선 · ②+# = 쌍둥이 장대</td></tr>
-<tr><td><b style="font-size:20px">③</b></td><td><b>끝</b> — 그 거래가 끝난 날</td><td>빨강 ③ = 손절가 또는 매도선 이탈</td></tr>
-</table>
-<p>표시를 <b>누르면</b>(PC는 마우스를 대면) 이름이 뜹니다. 예: 「② 매도 (위 채널선)」. 차트 아래 범례의 <b>🏷 글자 자세히 보기</b>를 누르면 예전처럼 글자로 모두 보입니다.</p>
-<h3>작은 그림 — 패턴 모양 그대로</h3>
-<figure><img src="/assets/guide_icons_ko.jpg" alt="패턴 그림 12개" loading="lazy"><figcaption>위 줄과 아래 줄 왼쪽 셋은 <b>바닥 다지기(매수 쪽)</b>, 오른쪽 셋은 <b>매도·경고</b>입니다. 점선 테두리 그림은 <b>지금 만들고 있는 패턴</b>입니다.</figcaption></figure>
-<h3>선과 색</h3>
-<table>
-<tr><th style="width:30%">보이는 것</th><th>뜻</th></tr>
-<tr><td>초록 점선 + 초록 가격표</td><td><b>매수점</b> — 이 값을 뚫고 올라서는 날이 신호 날</td></tr>
-<tr><td>빨강 선(가는 것)</td><td><b>매도선</b> — 규칙이 정한 매도 기준</td></tr>
-<tr><td>빨강·검정 굵은 선</td><td>50일선(주봉 10주선)·200일선(주봉 40주선). ⚙ 설정에서 바꿀 수 있음</td></tr>
-<tr><td>파란 점선 상자</td><td>지금 만드는 바닥 다지기(매수점까지)</td></tr>
-<tr><td>분홍 상자</td><td>과열 꼭지 구간 (경고)</td></tr>
-<tr><td>Ⓔ · Ⓓ</td><td>실적 발표일(EPS 전년비) · 배당락일. 주황 점선 = 다음 실적 예정일</td></tr>
-<tr><td>아래 RS 칸</td><td>파란 RS선(주가 ÷ 지수), 21·50 평균. 「RS 신고가」면 초록 글자</td></tr>
-<tr><td>맨 아래 거래량</td><td>평균 대비 % 표시. 돌파 날 거래량이 크면 더 믿을 만함</td></tr>
-</table>
-<h3>차트 움직이기</h3>
-<table>
-<tr><th style="width:30%">하고 싶은 것</th><th>방법</th></tr>
-<tr><td>기간 늘리기·줄이기</td><td>두 손가락 벌리기·오므리기, 또는 아래 날짜 눈금을 좌우로 끌기</td></tr>
-<tr><td>가격 범위 늘리기·줄이기</td><td>오른쪽 가격 눈금을 위아래로 끌기</td></tr>
-<tr><td>원래대로</td><td><b>A</b> (자동 맞춤) · 눈금 더블탭</td></tr>
-<tr><td>로그 눈금</td><td><b>L</b> (기본 켬 — 오래 오른 주식도 모양이 정확)</td></tr>
-<tr><td>주봉·일봉·월봉·시간봉·10분봉</td><td>차트 위 버튼. 매매 판단은 <b>일봉</b>, 큰 그림은 <b>주봉</b></td></tr>
-<tr><td>좋은 돌파만</td><td>조건을 모두 갖춘 돌파만 남겨 보기</td></tr>
-<tr><td>선 색·굵기·이동평균</td><td>⚙ 설정 또는 차트 더블탭</td></tr>
-</table>
-
-</div></details><details class="zf"><summary>9. 편하게 보는 기능</summary><div class="zfb"><!--zrg:tools-->
-<h2 id="tools">9. 편하게 보는 기능</h2>
-<table>
-<tr><th style="width:26%">기능</th><th>어디서 · 어떻게</th></tr>
-<tr><td>📊 종목 비교</td><td>첫 화면 찾기 칸 옆이나 차트 화면의 <b>「📊 비교」</b>. 최대 8개 종목·ETF를 같은 날부터 한 그래프에 겹쳐 봅니다. 기간 버튼, 날짜 직접 넣기, 로그 눈금을 고를 수 있습니다.</td></tr>
-<tr><td>목록 이어 보기</td><td>스캔이나 종목 목록에서 한 종목을 누르면, 차트 아래 막대의 <b>◀ · 다음 ▶ · 목록</b>으로 뒤로 가지 않고 계속 넘겨 봅니다. PC에서는 ← → 키도 됩니다.</td></tr>
-<tr><td>🇺🇸 · 🇰🇷 전체 스캔</td><td><b>⭐ 종목</b> 탭 위의 큰 버튼. 표의 정렬 버튼(RS · 오늘 등락 · 가격 · 이름)으로 순서를 바꿉니다.</td></tr>
-<tr><td>⚙ 차트 설정 · 이평선</td><td>차트 위의 파란 버튼. 이동평균선을 더하거나 빼고, 색과 막대 모양을 바꿉니다.</td></tr>
-<tr><td>날짜 보기</td><td>차트에 커서(또는 손가락)를 대면 아래에 그 날짜가 보입니다.</td></tr>
-<tr><td>관심 종목</td><td>차트 화면의 <b>☆ 관심</b>. 새 신호가 뜨면 첫 화면에서 알려 줍니다.</td></tr>
-<tr><td>의견 보내기</td><td>화면 아래 띠의 파란 버튼. 불편한 점을 적어 주시면 보통 그날 고칩니다.</td></tr>
-</table>
-<!--/zrg:tools-->
-
-</div></details><details class="zf"><summary>10. 잘 쓰는 법 — 하루 5분</summary><div class="zfb"><h2 id="habits">10. 잘 쓰는 법 — 하루 5분</h2>
-<table>
-<tr><th style="width:8%">#</th><th>습관</th></tr>
-<tr><td>1</td><td><b>🌤️ 시장 날씨의 「지금 어디?」부터.</b> 빨간 테두리 단계의 「👉 지금 할 일」대로 — 「기다림」이면 새로 사지 않고 지켜만 봅니다.</td></tr>
-<tr><td>2</td><td><b>⭐ 종목 → 매수 대기</b>를 관심 목록(☆)에 넣어 둡니다. 매수점까지 거리가 가까운 순서로 봅니다.</td></tr>
-<tr><td>3</td><td><b>사는 날은 돌파하는 날 하루뿐.</b> 지나간 돌파를 쫓아가지 않습니다(「보유」 표시).</td></tr>
-<tr><td>4</td><td><b>사기 전에 손절가를 정합니다</b> — 앱이 그 값을 같이 보여 줍니다.</td></tr>
-<tr><td>5</td><td><b>＋ 기록</b>으로 사고판 것을 적으면 💼 내 자산에서 지수와 비교됩니다.</td></tr>
-<tr><td>6</td><td><b>🔥 돈의 흐름</b>에서 주도 업종을 보고, 그 안의 종목을 먼저 봅니다.</td></tr>
-<tr><td>7</td><td><b>🧪 모델 포트폴리오</b>로 규칙이 지금 통하는지 확인합니다. 규칙도 틀릴 수 있습니다.</td></tr>
-</table>
-
-</div></details><details class="zf"><summary>11. 자주 묻는 질문</summary><div class="zfb"><h2 id="faq">11. 자주 묻는 질문</h2>
-<p><b>Q. 「매수」면 사야 하나요?</b><br>아니요. 「매수」는 규칙이 계산한 결과일 뿐 추천이 아닙니다. 판단과 책임은 본인에게 있습니다.</p>
-<p><b>Q. 가격이 증권사와 조금 달라요.</b><br>장중 가격은 약 15분 늦습니다. 매수점 판정은 <b>종가</b> 기준이라 장 마감 뒤 다시 계산됩니다.</p>
-<p><b>Q. RS 점수는 무엇인가요?</b><br>다른 종목들과 비교한 주가 강도(1~99)입니다. 숫자가 클수록 강합니다.</p>
-<p><b>Q. 한국 종목도 영어로 찾을 수 있나요?</b><br>네. 「Samsung」처럼 영어로 쳐도, 「삼성」처럼 한글로 쳐도 찾습니다.</p>
-<p><b>Q. 내 기록은 누가 보나요?</b><br>사람마다 따로 암호화해 보관하고, 다른 사용자는 볼 수 없습니다. 운영자는 열어 보지 않습니다. 서버에 남기지 않고 내 기기에만 두거나 언제든 전부 지울 수도 있습니다(<a href="#assets">6-6</a>).</p>
-</div></details><details class="zf"><summary>12. 최근 바뀐 것</summary><div class="zfb"><!--zrg:changes-->
-<h2 id="changes">12. 최근 바뀐 것</h2>
+</div></details>
+<details class="zf"><summary>11. 최근 바뀐 것</summary><div class="zfb"><!--zrg:changes-->
+<h2 id="changes">11. 최근 바뀐 것</h2>
 <p>앱은 시험판 기간 동안 거의 매일 바뀝니다. 바뀐 것을 여기에 날짜순으로 적습니다.</p>
 <table>
 <tr><th style="width:18%">날짜</th><th>바뀐 것</th></tr>
+<tr><td>2026-12-06</td><td>사용법(이 쪽 · 앱 안 「📘 사용법」)을 지금 앱에 맞게 새로 고침: 메뉴 5개 · 시장 탭 3화면 · 아이디어 · 모델 포트폴리오 · 종목 차트 읽기, 휴대폰 화면 그림 한·영.</td></tr>
+<tr><td>2026-12-05</td><td>히트맵 상자를 누르면 그 업종 오늘 뉴스와 업종 안 종목(📅 실적 꼬리표) · 「왜 움직였나」 표 · 같은 사건 기사는 한 줄로 묶기 · 오늘 탭 「⚡ 오늘 크게 움직인 내 종목」.</td></tr>
+<tr><td></td><td>히트맵 순서가 업종 순위 탭(한국/미국)을 따름 · 뉴스 탭은 내 종목 › 모델 › 아이디어 › 주도 업종 › 큰 주제 순서로 묶음.</td></tr>
+<tr><td>2026-12-04</td><td>메뉴를 5개로 정리(오늘 · 시장 · 내 종목 · 아이디어 · 모델 포트폴리오) · 아이디어에 🎯 ZekiRex™ 25 와 📡 돌파 레이더(🚀 막 돌파 · ⏳ 돌파 형성 중, 표 머리로 정렬).</td></tr>
+<tr><td></td><td>미국 · 한국 종목 차트를 똑같이 그림(패턴 이름 · ◆ 돌파 · FTD 꼬리표).</td></tr>
 <tr><td>2026-11-30</td><td>🌤️ 시장 날씨 맨 위에 「지금 어디?」 계단이 생겼습니다 — 🇺🇸 3단 · 🇰🇷 4단, 아래 1에서 위로. 빨간 테두리가 지금 단계이고, 그 아래 「👉 지금 할 일」 한 줄.</td></tr>
 <tr><td>2026-11-29</td><td>「📥 여러 줄 넣기」의 순서가 <b>종목, 날짜, 1주 가격, 수량</b>으로 바뀌었습니다. 읽지 못한 줄·가격이 이상한 줄을 넣기 전에 보여 줍니다.</td></tr>
 <tr><td></td><td>💼 내 자산에 「계좌별 기간 변화」(1일 · 1주 · 1개월 · 3개월 · 올해 · 1년 · 전체, 새로 넣은 돈은 빼고 계산)와 💰 실현 손익 · 📜 거래 기록 표(칸 제목을 누르면 정렬)가 생겼습니다.</td></tr>
-<tr><td></td><td>⭐ 종목에서 나라(한국 · 미국 · 전체) · 종류(규칙 통과 · 패턴 · 보유 · 관심) · 패턴을 골라 봅니다. 한국 종목은 모양만 보여 주고, 매수·매도 말은 미국 종목에만 씁니다.</td></tr>
 <tr><td>2026-11-27</td><td>🔥 돈의 흐름에 업종 순위 표가 생겼습니다 — 순위·3주 순위 변화·3개월 등락·체력(50일선 위 종목 비율), 🔥 주도 업종 표시. 업종 이름을 누르면 그 안 종목 목록이 열립니다.</td></tr>
 <tr><td></td><td>📰 뉴스 맨 위에 뉴스 열지도(주제별 상자 · 크기 = 매체 수 · 색 = 지난 판보다 더/덜 다룸)와 「지금 꼭 볼 5가지」가 생겼습니다.</td></tr>
 <tr><td></td><td>지수 카드마다 시장 단계(조정 → 랠리 시도 N일째 → 팔로우 스루 → 상승)와 시장 체력 5단계(매우 약함 · 약함 · 보통 · 튼튼 · 과열)가 보입니다.</td></tr>
-<tr><td>2026-11-21</td><td>오늘 화면의 「밤사이 미국 → 오늘 한국」 대신 「이번 하락의 모양」: 무엇이 버티고 무엇이 빠지는지, 가장 닮은 과거 하락장과 그 바닥 뒤 1년을 보여 줍니다 (예측 아님).</td></tr>
 <tr><td>2026-11-20</td><td>차트의 RS · 거래량 표시를 짧은 말로: 「▼ 시장보다 약함 · 21일·50일 평균 아래」 · 「오늘 거래량 7.1M · 평소 7.3M · 97% (보통)」.</td></tr>
 <tr><td></td><td>차트 왼쪽 위에 그 종목·지수의 기간 수익률(올해 · 1년)이 보입니다.</td></tr>
 <tr><td></td><td>「ZekiRex™ Today」의 KOSPI · KOSDAQ 칸을 누르면 그 지수 차트가 열립니다.</td></tr>
@@ -381,9 +276,7 @@
 <tr><td></td><td>「📥 가진 주식 한 번에 넣기」: 여러 종목을 붙여 넣거나 CSV 파일로 한 번에 넣습니다.</td></tr>
 <tr><td></td><td>보유 종목 고치기·지우기: 종목 옆 ✎, 차트 화면의 「✎ 보유 고치기」.</td></tr>
 <tr><td></td><td>계좌 이름 바꾸기 · 계좌 지우기 · 「이 계좌에 종목 넣기」.</td></tr>
-<tr><td></td><td>매수 · 매도 기록 창이 휴대폰 한 화면에 맞게 바뀌었고, 종목 칸에 글자를 치면 후보가 나옵니다.</td></tr>
 <tr><td></td><td>거래 기록 내려받기(CSV)가 됩니다.</td></tr>
-<tr><td></td><td>「📋 보유 성적표」: 종목마다 오늘 · 1주 · 1개월 · 산 뒤 · 지수 대비 · 매도선 상태를 한 표로.</td></tr>
 <tr><td></td><td>차트 아래 Ⓓ(배당)·Ⓔ(실적) 동그라미를 누르면 날짜·금액·EPS 변화를 작은 창으로 보여 줍니다.</td></tr>
 <tr><td></td><td>휴대폰에서 가격 칸을 한 번 누르면 그 날의 날짜·종가가 나오고, 가격·날짜 눈금을 두 번 누르면 자동으로 맞춥니다.</td></tr>
 <tr><td>2026-11-19</td><td>「🔒 내 기록 보관」: 내 기기에만 보관하기, 내 기록 전부 지우기, 백업 파일.</td></tr>
@@ -392,9 +285,10 @@
 <tr><td></td><td>차트에 커서를 대면 날짜가 보이고, 「⚙ 차트 설정 · 이평선」에서 이동평균선을 더하거나 뺍니다.</td></tr>
 </table>
 <!--/zrg:changes-->
-
-<div class="note">ZekiRex™는 투자자문업자가 아니며, 앱의 모든 표시는 정해진 규칙을 공개 자료에 기계적으로 적용한 결과입니다. 종목 추천이나 투자 권유가 아니고, 원금 손실이 날 수 있습니다. 자세한 내용은 <a href="/disclaimer.html">면책 고지</a>와 앱의 <a href="https://app.zekirex.com/out/legal.html">법적 고지</a>를 보세요.</div>
-</div></details></div></main>
+</div></details>
+</div>
+<div class="note" style="margin-top:14px">ZekiRex™는 투자자문업자가 아니며, 앱의 모든 표시는 정해진 방법을 공개 자료에 기계적으로 적용한 결과입니다. 종목 추천이나 투자 권유가 아니고, 원금 손실이 날 수 있습니다. 자세한 내용은 <a href="/disclaimer.html">면책 고지</a>.</div>
+</div></main>
 
 <footer class="site"><div class="wrap">
 <div class="brandf">Zeki<span>Rex</span><sup class="tm">™</sup></div>
