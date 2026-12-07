@@ -2912,7 +2912,7 @@
  ],
  "_curation": "2026-11-17 Rex: 사이트를 대표하는 영상만 싣는다. hidden=true 는 유튜브에만 둔다(주간 채점·종목 해부 등 중단·시기성 영상). 새 영상은 build·memory 시리즈만 자동 공개, 나머지는 hidden 으로 들어와 선별 후 공개.",
  "popularity": {
-  "asof": "2026-12-05",
+  "asof": "2026-12-06",
   "window_days": 28,
   "metric": "views",
   "rows": {
@@ -2944,10 +2944,6 @@
     1027,
     9
    ],
-   "rQx8N947E9w": [
-    1013,
-    0
-   ],
    "ZzodtxSYMXw": [
     1009,
     3
@@ -2976,10 +2972,6 @@
     517,
     0
    ],
-   "Y_9WxQ9wZJw": [
-    500,
-    0
-   ],
    "S40is_VpVhA": [
     413,
     0
@@ -2987,10 +2979,6 @@
    "l40s0a2hre4": [
     366,
     7
-   ],
-   "p5r2vZ9WGd0": [
-    351,
-    0
    ],
    "XGZahphKnSA": [
     337,
@@ -3004,13 +2992,17 @@
     295,
     1
    ],
+   "p5r2vZ9WGd0": [
+    257,
+    0
+   ],
+   "rQx8N947E9w": [
+    220,
+    0
+   ],
    "bgZ--tRqni0": [
     219,
     3
-   ],
-   "VLe3Surv92Y": [
-    202,
-    0
    ],
    "FDAhE002yVw": [
     188,
@@ -3044,6 +3036,10 @@
     121,
     3
    ],
+   "VLe3Surv92Y": [
+    117,
+    0
+   ],
    "mhNQX2iYhS4": [
     84,
     0
@@ -3056,10 +3052,6 @@
     73,
     -1
    ],
-   "-HC6ESCp7VU": [
-    63,
-    0
-   ],
    "rfhyz8Ggigo": [
     61,
     0
@@ -3068,36 +3060,32 @@
     54,
     0
    ],
-   "jFB7cP18M14": [
-    48,
+   "-HC6ESCp7VU": [
+    49,
     0
    ],
-   "UbnkEbtTcIg": [
-    46,
+   "jFB7cP18M14": [
+    48,
     0
    ],
    "loE-QBT9kCI": [
     44,
     1
    ],
-   "rOsgdEIpkw8": [
-    37,
-    0
-   ],
    "IN7Cw2sJ06A": [
-    36,
+    32,
     0
    ],
-   "OZf_vlBiXH0": [
-    35,
+   "UbnkEbtTcIg": [
+    29,
     0
    ],
-   "MFsKiKeyINE": [
-    30,
+   "rOsgdEIpkw8": [
+    27,
     0
    ],
    "TSExHEMNysU": [
-    27,
+    22,
     0
    ],
    "5lRG8IZnNBg": [
@@ -3108,27 +3096,31 @@
     16,
     0
    ],
-   "SoKNh9_6t1U": [
+   "OZf_vlBiXH0": [
     15,
     0
    ],
-   "u02qE30XOeE": [
-    8,
+   "Y_9WxQ9wZJw": [
+    13,
     0
    ],
-   "y9mFLVDLdes": [
-    8,
+   "MFsKiKeyINE": [
+    12,
+    0
+   ],
+   "SoKNh9_6t1U": [
+    12,
     0
    ],
    "ZPmVJATK6kU": [
-    7,
-    0
-   ],
-   "4vbsvFRDWVo": [
     6,
     0
    ],
-   "wdxSLG-qqPk": [
+   "u02qE30XOeE": [
+    6,
+    0
+   ],
+   "y9mFLVDLdes": [
     6,
     0
    ],
@@ -3136,27 +3128,23 @@
     5,
     0
    ],
-   "M7Z_ntzRwo4": [
+   "4vbsvFRDWVo": [
     5,
     0
    ],
-   "hH-wMTViLQo": [
+   "wdxSLG-qqPk": [
     5,
-    0
-   ],
-   "rMraBbjOwG8": [
-    5,
-    0
-   ],
-   "DazMISBOLH4": [
-    4,
-    0
-   ],
-   "YG6EG8mEdgg": [
-    4,
     0
    ],
    "YyEblSA_vtg": [
+    4,
+    0
+   ],
+   "hH-wMTViLQo": [
+    4,
+    0
+   ],
+   "rMraBbjOwG8": [
     4,
     0
    ],
@@ -3164,7 +3152,7 @@
     3,
     0
    ],
-   "62oE92NSTm0": [
+   "DazMISBOLH4": [
     3,
     0
    ],
@@ -3172,24 +3160,32 @@
     3,
     0
    ],
-   "WEtkUOUXud4": [
+   "YG6EG8mEdgg": [
     3,
+    0
+   ],
+   "62oE92NSTm0": [
+    2,
+    0
+   ],
+   "M7Z_ntzRwo4": [
+    2,
+    0
+   ],
+   "WEtkUOUXud4": [
+    2,
     0
    ],
    "i7sPerfsY5U": [
-    3,
+    2,
     0
    ],
    "HY9iNqGYDy4": [
-    2,
+    1,
     0
    ],
    "L4tdtf4uptU": [
-    2,
-    0
-   ],
-   "pdQXntfyrlE": [
-    2,
+    1,
     0
    ],
    "TkiPnvVFK8o": [
@@ -3262,7 +3258,7 @@
   "pkTYjcb2snw": 289,
   "MK5Ugro9qI0": 174,
   "iRU39-IV4ik": 181,
-  "ZyOebNo6YLo": 302,
+  "ZyOebNo6YLo": 303,
   "jFB7cP18M14": 49,
   "bgZ--tRqni0": 222,
   "l40s0a2hre4": 367,
