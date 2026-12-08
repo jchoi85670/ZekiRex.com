@@ -94,3 +94,27 @@
     document.addEventListener('click',function(ev){ var a=ev.target&&ev.target.closest?ev.target.closest('a'):null; if(a) tag(a); },true);
   }catch(e){}
 })();
+
+// 2026-12-08 Rex: 기본 언어 = 영어, 「한국어」 단추로 전환(선택 기억). ?lang=ko 링크는 한국어로 고정.
+// 영어 쪽 유튜브 링크는 영어 채널 @ZekiRexAITrading 로.
+(function(){try{
+  var K='zr_lang',p=location.pathname,q=new URLSearchParams(location.search);
+  function st(v){try{localStorage.setItem(K,v)}catch(e){}}
+  function gt(){try{return localStorage.getItem(K)}catch(e){return null}}
+  if(q.get('lang')==='ko')st('ko'); else if(q.get('lang')==='en')st('en');
+  var isEn=(p==='/en'||p.indexOf('/en/')===0);
+  var pages=['','index.html','about.html','archive.html','bye.html','disclaimer.html','guide.html','live.html','plan.html','privacy.html','scorecard-prereg.html','scorecard.html','signals.html','start.html','terms.html','thermometer.html','videos.html'];
+  var name=p.replace(/^\//,'');
+  if(!isEn && pages.indexOf(name)>=0 && gt()!=='ko'){
+    location.replace('/en/'+(name==='index.html'?'':name)+location.search+location.hash); return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a'):null; if(!a)return;
+    var t=(a.textContent||'').trim();
+    if(t==='한국어'||a.getAttribute('lang')==='ko')st('ko'); else if(t==='English'||a.getAttribute('lang')==='en')st('en');
+  },true);
+  if(isEn){
+    var fix=function(){var L=document.querySelectorAll('a[href*="youtube.com/@TheZekiRex"]');for(var i=0;i<L.length;i++){L[i].href=L[i].href.replace('@TheZekiRex','@ZekiRexAITrading')}};
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix); else fix();
+  }
+}catch(e){}})();
