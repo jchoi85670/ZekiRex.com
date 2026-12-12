@@ -3364,8 +3364,8 @@
   }
  },
  "privacy": {
-  "lJSDQgKNP1o": "private",
-  "gnFEUiUh7ng": "private",
+  "lJSDQgKNP1o": "public",
+  "gnFEUiUh7ng": "public",
   "1qVWkxX92gM": "public",
   "W7naB91M7p4": "public",
   "pkTYjcb2snw": "public",
@@ -3420,7 +3420,7 @@
  "views": {
   "lJSDQgKNP1o": 0,
   "gnFEUiUh7ng": 4,
-  "1qVWkxX92gM": 6176,
+  "1qVWkxX92gM": 6182,
   "W7naB91M7p4": 198,
   "pkTYjcb2snw": 365,
   "MK5Ugro9qI0": 178,
