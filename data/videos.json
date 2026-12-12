@@ -3044,7 +3044,7 @@
  ],
  "_curation": "2026-11-17 Rex: 사이트를 대표하는 영상만 싣는다. hidden=true 는 유튜브에만 둔다(주간 채점·종목 해부 등 중단·시기성 영상). 새 영상은 build·memory 시리즈만 자동 공개, 나머지는 hidden 으로 들어와 선별 후 공개.",
  "popularity": {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "window_days": 28,
   "metric": "views",
   "rows": {
@@ -3072,13 +3072,13 @@
     1046,
     2
    ],
-   "D9LLbs9I-7g": [
-    1025,
-    9
-   ],
    "ZzodtxSYMXw": [
     1009,
     3
+   ],
+   "D9LLbs9I-7g": [
+    1008,
+    9
    ],
    "0QsGM1EjjFI": [
     982,
@@ -3156,24 +3156,24 @@
     183,
     0
    ],
-   "hzDu3Z3jUQA": [
-    182,
-    1
-   ],
    "MK5Ugro9qI0": [
     178,
     3
+   ],
+   "hzDu3Z3jUQA": [
+    172,
+    1
    ],
    "ATyChLGRQTU": [
     157,
     0
    ],
    "p5r2vZ9WGd0": [
-    116,
+    102,
     0
    ],
    "VLe3Surv92Y": [
-    104,
+    99,
     0
    ],
    "30ggRVhQROc": [
@@ -3188,10 +3188,6 @@
     61,
     0
    ],
-   "mhNQX2iYhS4": [
-    56,
-    0
-   ],
    "VgKZ64ql5HQ": [
     54,
     0
@@ -3203,6 +3199,10 @@
    "loE-QBT9kCI": [
     44,
     1
+   ],
+   "mhNQX2iYhS4": [
+    23,
+    0
    ],
    "5lRG8IZnNBg": [
     16,
@@ -3221,19 +3221,19 @@
     0
    ],
    "IN7Cw2sJ06A": [
-    12,
+    11,
     0
    ],
    "rOsgdEIpkw8": [
-    12,
-    0
-   ],
-   "OZf_vlBiXH0": [
-    10,
+    11,
     0
    ],
    "Y_9WxQ9wZJw": [
     10,
+    0
+   ],
+   "OZf_vlBiXH0": [
+    9,
     0
    ],
    "SoKNh9_6t1U": [
@@ -3244,10 +3244,6 @@
     9,
     0
    ],
-   "-HC6ESCp7VU": [
-    8,
-    0
-   ],
    "2ai_e19ChXU": [
     7,
     0
@@ -3256,15 +3252,19 @@
     7,
     0
    ],
+   "-HC6ESCp7VU": [
+    6,
+    0
+   ],
    "YyEblSA_vtg": [
     6,
     0
    ],
-   "y9mFLVDLdes": [
-    6,
+   "4vbsvFRDWVo": [
+    5,
     0
    ],
-   "4vbsvFRDWVo": [
+   "y9mFLVDLdes": [
     5,
     0
    ],
@@ -3324,19 +3324,11 @@
     1,
     0
    ],
-   "TkiPnvVFK8o": [
-    1,
-    0
-   ],
    "ZPmVJATK6kU": [
     1,
     0
    ],
    "_Ooc8f1824Q": [
-    1,
-    0
-   ],
-   "u02qE30XOeE": [
     1,
     0
    ],
@@ -3401,8 +3393,8 @@
  },
  "views": {
   "gnFEUiUh7ng": 4,
-  "1qVWkxX92gM": 6150,
-  "W7naB91M7p4": 195,
+  "1qVWkxX92gM": 6163,
+  "W7naB91M7p4": 198,
   "pkTYjcb2snw": 365,
   "MK5Ugro9qI0": 178,
   "iRU39-IV4ik": 183,
