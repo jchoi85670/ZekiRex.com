@@ -3074,15 +3074,15 @@
   "metric": "views",
   "rows": {
    "1qVWkxX92gM": [
-    5079,
-    9
+    5828,
+    10
    ],
    "m9Td3lPKew0": [
-    3443,
+    3445,
     34
    ],
    "M_UUHtnGTDI": [
-    1341,
+    1342,
     2
    ],
    "2mdAsfe-97I": [
@@ -3106,15 +3106,19 @@
     9
    ],
    "0QsGM1EjjFI": [
-    982,
+    983,
     1
    ],
    "lVj2M7NRlUw": [
     970,
     3
    ],
+   "SGFFAJTROfU": [
+    959,
+    1
+   ],
    "u7ufUSn563c": [
-    800,
+    801,
     4
    ],
    "GyOG1_f_iLA": [
@@ -3122,7 +3126,7 @@
     0
    ],
    "w7P3GMlIWnU": [
-    572,
+    652,
     0
    ],
    "ncoeHJR1F7Y": [
@@ -3133,16 +3137,12 @@
     518,
     0
    ],
-   "SGFFAJTROfU": [
-    482,
-    1
-   ],
    "S40is_VpVhA": [
     413,
     0
    ],
    "l40s0a2hre4": [
-    371,
+    373,
     7
    ],
    "pkTYjcb2snw": [
@@ -3150,7 +3150,7 @@
     3
    ],
    "XGZahphKnSA": [
-    340,
+    341,
     0
    ],
    "ZyOebNo6YLo": [
@@ -3158,12 +3158,16 @@
     1
    ],
    "vidqlPizol0": [
-    299,
+    300,
     1
    ],
    "bgZ--tRqni0": [
-    224,
+    225,
     3
+   ],
+   "W7naB91M7p4": [
+    190,
+    1
    ],
    "FDAhE002yVw": [
     189,
@@ -3172,10 +3176,6 @@
    "d31ikYzMljA": [
     184,
     2
-   ],
-   "W7naB91M7p4": [
-    183,
-    1
    ],
    "iRU39-IV4ik": [
     183,
@@ -3230,7 +3230,7 @@
     0
    ],
    "5lRG8IZnNBg": [
-    16,
+    18,
     0
    ],
    "l276xYYJQkI": [
@@ -3420,7 +3420,7 @@
  "views": {
   "lJSDQgKNP1o": 0,
   "gnFEUiUh7ng": 4,
-  "1qVWkxX92gM": 6167,
+  "1qVWkxX92gM": 6176,
   "W7naB91M7p4": 198,
   "pkTYjcb2snw": 365,
   "MK5Ugro9qI0": 178,
