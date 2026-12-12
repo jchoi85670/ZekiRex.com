@@ -75,6 +75,31 @@
  ],
  "videos": [
   {
+   "id": "lJSDQgKNP1o",
+   "series": "news",
+   "part": null,
+   "public_at": "2026-12-12T22:00:00+00:00",
+   "secs": 146,
+   "title_ko": "썸네일, 나중에 바꾸면 될까? 클로드와 두 번 해 봤습니다",
+   "title_en": "썸네일, 나중에 바꾸면 될까? 클로드와 두 번 해 봤습니다",
+   "sum_ko": [
+    "전체 이야기(본편) 👉 https://youtu.be/gnFEUiUh7ng",
+    "클릭률은 3.2%에서 8.0%로 올랐는데, 유튜브가 보여 준 횟수는 2,353번에서 764번으로 — 썸네일 교체 실험 두 번의 실제 숫자."
+   ],
+   "sum_en": [
+    "전체 이야기(본편) 👉 https://youtu.be/gnFEUiUh7ng",
+    "클릭률은 3.2%에서 8.0%로 올랐는데, 유튜브가 보여 준 횟수는 2,353번에서 764번으로 — 썸네일 교체 실험 두 번의 실제 숫자."
+   ],
+   "chapters": [],
+   "sources_ko": "",
+   "sources_en": "",
+   "hold_ko": "",
+   "hold_en": "",
+   "date": "2026-12-12",
+   "auto": true,
+   "hidden": true
+  },
+  {
    "id": "gnFEUiUh7ng",
    "series": "news",
    "part": null,
@@ -3339,6 +3364,7 @@
   }
  },
  "privacy": {
+  "lJSDQgKNP1o": "private",
   "gnFEUiUh7ng": "private",
   "1qVWkxX92gM": "public",
   "W7naB91M7p4": "public",
@@ -3392,8 +3418,9 @@
   "aEnItg9maJo": "deleted"
  },
  "views": {
+  "lJSDQgKNP1o": 0,
   "gnFEUiUh7ng": 4,
-  "1qVWkxX92gM": 6163,
+  "1qVWkxX92gM": 6165,
   "W7naB91M7p4": 198,
   "pkTYjcb2snw": 365,
   "MK5Ugro9qI0": 178,
