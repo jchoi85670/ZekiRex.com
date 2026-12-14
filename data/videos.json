@@ -3135,11 +3135,11 @@
   "metric": "views",
   "rows": {
    "1qVWkxX92gM": [
-    6172,
+    6200,
     13
    ],
    "m9Td3lPKew0": [
-    3445,
+    3446,
     34
    ],
    "M_UUHtnGTDI": [
@@ -3167,7 +3167,7 @@
     3
    ],
    "SGFFAJTROfU": [
-    954,
+    955,
     1
    ],
    "u7ufUSn563c": [
@@ -3179,7 +3179,7 @@
     0
    ],
    "w7P3GMlIWnU": [
-    650,
+    652,
     0
    ],
    "ncoeHJR1F7Y": [
@@ -3199,7 +3199,7 @@
     7
    ],
    "pkTYjcb2snw": [
-    365,
+    366,
     3
    ],
    "XGZahphKnSA": [
@@ -3215,11 +3215,11 @@
     1
    ],
    "bgZ--tRqni0": [
-    225,
+    226,
     3
    ],
    "W7naB91M7p4": [
-    198,
+    200,
     1
    ],
    "d31ikYzMljA": [
@@ -3227,7 +3227,7 @@
     2
    ],
    "iRU39-IV4ik": [
-    183,
+    184,
     0
    ],
    "MK5Ugro9qI0": [
@@ -3239,19 +3239,23 @@
     0
    ],
    "ATyChLGRQTU": [
-    124,
+    125,
+    0
+   ],
+   "gnFEUiUh7ng": [
+    112,
     0
    ],
    "30ggRVhQROc": [
-    83,
+    84,
     0
    ],
    "VLe3Surv92Y": [
-    80,
+    81,
     0
    ],
    "IlffKUqt_vE": [
-    75,
+    76,
     -1
    ],
    "p5r2vZ9WGd0": [
@@ -3278,6 +3282,10 @@
     44,
     1
    ],
+   "lJSDQgKNP1o": [
+    24,
+    0
+   ],
    "5lRG8IZnNBg": [
     18,
     0
@@ -3291,6 +3299,10 @@
     0
    ],
    "mhNQX2iYhS4": [
+    8,
+    0
+   ],
+   "rOsgdEIpkw8": [
     8,
     0
    ],
@@ -3318,10 +3330,6 @@
     6,
     0
    ],
-   "rOsgdEIpkw8": [
-    6,
-    0
-   ],
    "-HC6ESCp7VU": [
     5,
     0
@@ -3342,11 +3350,11 @@
     4,
     0
    ],
-   "gnFEUiUh7ng": [
+   "hH-wMTViLQo": [
     4,
     0
    ],
-   "hH-wMTViLQo": [
+   "i7sPerfsY5U": [
     4,
     0
    ],
@@ -3362,7 +3370,7 @@
     3,
     0
    ],
-   "i7sPerfsY5U": [
+   "pdQXntfyrlE": [
     3,
     0
    ],
@@ -3379,6 +3387,10 @@
     0
    ],
    "L4tdtf4uptU": [
+    1,
+    0
+   ],
+   "M7Z_ntzRwo4": [
     1,
     0
    ],
@@ -3467,7 +3479,7 @@
   "RIEjNwL66Vk": 137,
   "lJSDQgKNP1o": 33,
   "gnFEUiUh7ng": 128,
-  "1qVWkxX92gM": 6222,
+  "1qVWkxX92gM": 6223,
   "W7naB91M7p4": 200,
   "pkTYjcb2snw": 366,
   "MK5Ugro9qI0": 178,
