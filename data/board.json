@@ -23,7 +23,7 @@
   "s2": false,
   "s3": false,
   "exp_yoy": 292.8,
-  "gap": -28.7,
+  "gap": -28.6,
   "dd": -54.6,
   "exp_month": "2026-10",
   "px_week": "2026-12-18",
@@ -39,5 +39,5 @@
  },
  "us_stance": "red",
  "kr_stance": "red",
- "built": "2026-12-18T16:12"
+ "built": "2026-12-18T18:12"
 }
