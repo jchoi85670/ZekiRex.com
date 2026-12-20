@@ -75,6 +75,72 @@
  ],
  "videos": [
   {
+   "id": "Sdhheyunnd4",
+   "series": "news",
+   "part": null,
+   "public_at": null,
+   "secs": 357,
+   "title_ko": "서학개미 TOP 종목 vs AI 실계좌, 4개월 계산해 보니 | 테슬라·엔비디아·SOXL",
+   "title_en": "서학개미 TOP 종목 vs AI 실계좌, 4개월 계산해 보니 | 테슬라·엔비디아·SOXL",
+   "sum_ko": [
+    "서학개미가 미국에 가장 많이 맡긴 종목들 — 테슬라, 엔비디아, 알파벳, SOXL, QQQ, VOO, 애플, 팔란티어, TQQQ.",
+    "8월 11일에 이 종목들을 똑같이 샀다면, 같은 날 시작한 ZekiRex™ AI 실계좌와 4개월 뒤 무엇이 달랐을까요?"
+   ],
+   "sum_en": [
+    "서학개미가 미국에 가장 많이 맡긴 종목들 — 테슬라, 엔비디아, 알파벳, SOXL, QQQ, VOO, 애플, 팔란티어, TQQQ.",
+    "8월 11일에 이 종목들을 똑같이 샀다면, 같은 날 시작한 ZekiRex™ AI 실계좌와 4개월 뒤 무엇이 달랐을까요?"
+   ],
+   "chapters": [
+    [
+     "0:00",
+     "오늘의 계산",
+     "오늘의 계산"
+    ],
+    [
+     "0:41",
+     "1부 · 서학개미는 무엇을 들고 있나",
+     "1부 · 서학개미는 무엇을 들고 있나"
+    ],
+    [
+     "1:25",
+     "2부 · 아홉 종목 성적표",
+     "2부 · 아홉 종목 성적표"
+    ],
+    [
+     "2:22",
+     "3부 · AI는 무엇을 했나",
+     "3부 · AI는 무엇을 했나"
+    ],
+    [
+     "3:27",
+     "4부 · AI가 놓친 것",
+     "4부 · AI가 놓친 것"
+    ],
+    [
+     "4:04",
+     "5부 · 지금 AI 규칙 눈으로",
+     "5부 · 지금 AI 규칙 눈으로"
+    ],
+    [
+     "4:38",
+     "지금은 어디쯤",
+     "지금은 어디쯤"
+    ],
+    [
+     "5:17",
+     "정리",
+     "정리"
+    ]
+   ],
+   "sources_ko": "",
+   "sources_en": "",
+   "hold_ko": "",
+   "hold_en": "",
+   "date": "2026-12-20",
+   "auto": true,
+   "hidden": true
+  },
+  {
    "id": "5N_5w0HTHyo",
    "series": "news",
    "part": null,
@@ -3518,6 +3584,7 @@
   }
  },
  "privacy": {
+  "Sdhheyunnd4": "public",
   "5N_5w0HTHyo": "public",
   "fDUF_Um6Uhk": "public",
   "RIEjNwL66Vk": "public",
@@ -3575,7 +3642,8 @@
   "aEnItg9maJo": "deleted"
  },
  "views": {
-  "5N_5w0HTHyo": 39,
+  "Sdhheyunnd4": 0,
+  "5N_5w0HTHyo": 45,
   "fDUF_Um6Uhk": 93,
   "RIEjNwL66Vk": 285,
   "lJSDQgKNP1o": 33,
