@@ -3429,7 +3429,7 @@
  ],
  "_curation": "2026-11-17 Rex: 사이트를 대표하는 영상만 싣는다. hidden=true 는 유튜브에만 둔다(주간 채점·종목 해부 등 중단·시기성 영상). 새 영상은 build·memory 시리즈만 자동 공개, 나머지는 hidden 으로 들어와 선별 후 공개.",
  "popularity": {
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "window_days": 28,
   "metric": "views",
   "rows": {
@@ -3481,10 +3481,6 @@
     178,
     3
    ],
-   "iRU39-IV4ik": [
-    141,
-    0
-   ],
    "gnFEUiUh7ng": [
     130,
     0
@@ -3497,9 +3493,9 @@
     73,
     0
    ],
-   "m9Td3lPKew0": [
-    62,
-    1
+   "iRU39-IV4ik": [
+    60,
+    0
    ],
    "VgKZ64ql5HQ": [
     54,
@@ -3509,32 +3505,36 @@
     44,
     1
    ],
+   "m9Td3lPKew0": [
+    39,
+    1
+   ],
    "lJSDQgKNP1o": [
     33,
     1
-   ],
-   "l40s0a2hre4": [
-    31,
-    0
    ],
    "VLe3Surv92Y": [
     24,
     0
    ],
    "IlffKUqt_vE": [
-    22,
-    0
-   ],
-   "bgZ--tRqni0": [
-    22,
+    21,
     0
    ],
    "30ggRVhQROc": [
     19,
     0
    ],
+   "bgZ--tRqni0": [
+    15,
+    0
+   ],
    "jFB7cP18M14": [
-    19,
+    14,
+    0
+   ],
+   "l40s0a2hre4": [
+    13,
     0
    ],
    "5lRG8IZnNBg": [
@@ -3553,19 +3553,15 @@
     10,
     0
    ],
-   "ATyChLGRQTU": [
-    8,
-    0
-   ],
    "j8lE4A4u-80": [
     8,
     0
    ],
-   "2mdAsfe-97I": [
+   "8k5ls3_7Gdw": [
     7,
     0
    ],
-   "8k5ls3_7Gdw": [
+   "ATyChLGRQTU": [
     7,
     0
    ],
@@ -3594,6 +3590,10 @@
     0
    ],
    "2ai_e19ChXU": [
+    2,
+    0
+   ],
+   "2mdAsfe-97I": [
     2,
     0
    ],
@@ -3715,7 +3715,7 @@
   "aEnItg9maJo": "deleted"
  },
  "views": {
-  "DN-ZtxtZI1g": 24,
+  "DN-ZtxtZI1g": 29,
   "Sdhheyunnd4": 249,
   "5N_5w0HTHyo": 74,
   "fDUF_Um6Uhk": 95,
